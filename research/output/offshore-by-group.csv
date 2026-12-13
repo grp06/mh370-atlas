@@ -1,0 +1,75 @@
+model,features,threshold_km,region,total,outside_at_release,ends_early,approaches,first_group,n,modes,p10_day,median_day,p90_day
+GLORYS,islands,5,arrow,484,484,165,201,Huvadhu,201,4,1.000,1.500,2.250
+GLORYS,islands,5,bracket,484,484,0,98,Addu,56,4,1.750,2.375,3.000
+GLORYS,islands,5,bracket,484,484,0,98,Fuvahmulah,42,4,1.500,2.000,2.725
+GLORYS,islands,5,trough,484,484,3,5,Northern / central Chagos,5,3,8.600,9.750,10.150
+GLORYS,islands,10,arrow,484,484,165,240,Huvadhu,240,4,1.000,1.500,2.000
+GLORYS,islands,10,bracket,484,484,0,146,Addu,79,4,1.750,2.250,2.750
+GLORYS,islands,10,bracket,484,484,0,146,Fuvahmulah,65,4,1.500,2.000,2.500
+GLORYS,islands,10,bracket,484,484,0,146,Huvadhu,2,1,2.025,2.125,2.225
+GLORYS,islands,10,trough,484,484,3,6,Northern / central Chagos,6,3,7.875,9.000,13.125
+GLORYS,islands,25,arrow,484,484,165,335,Huvadhu,335,4,0.750,1.250,1.750
+GLORYS,islands,25,bracket,484,484,0,315,Addu,89,4,1.700,2.000,2.750
+GLORYS,islands,25,bracket,484,484,0,315,Fuvahmulah,168,4,1.425,2.000,2.500
+GLORYS,islands,25,bracket,484,484,0,315,Huvadhu,58,4,1.250,1.750,2.250
+GLORYS,islands,25,cross,484,404,0,36,Huvadhu,13,4,0.250,0.250,0.500
+GLORYS,islands,25,cross,484,404,0,36,Laamu,23,4,0.250,0.250,0.500
+GLORYS,islands,25,trough,484,484,3,12,Northern / central Chagos,12,4,7.000,8.000,15.475
+GlobCurrent,islands,5,arrow,484,484,0,183,Huvadhu,183,4,1.750,2.500,3.500
+GlobCurrent,islands,5,bracket,484,484,0,41,Addu,22,4,4.275,5.125,6.450
+GlobCurrent,islands,5,bracket,484,484,0,41,Fuvahmulah,17,4,3.400,4.000,4.750
+GlobCurrent,islands,5,bracket,484,484,0,41,Huvadhu,2,2,3.800,4.000,4.200
+GlobCurrent,islands,5,cross,484,484,0,46,Laamu,46,4,0.500,0.750,1.000
+GlobCurrent,islands,10,arrow,484,484,0,214,Huvadhu,208,4,1.500,2.500,3.250
+GlobCurrent,islands,10,arrow,484,484,0,214,Laamu,6,1,2.375,2.875,3.375
+GlobCurrent,islands,10,bracket,484,484,0,52,Addu,22,4,4.025,4.875,6.425
+GlobCurrent,islands,10,bracket,484,484,0,52,Fuvahmulah,27,4,3.500,4.250,4.850
+GlobCurrent,islands,10,bracket,484,484,0,52,Huvadhu,3,2,3.500,3.500,3.900
+GlobCurrent,islands,10,cross,484,476,0,53,Laamu,53,4,0.250,0.750,1.000
+GlobCurrent,islands,25,arrow,484,484,0,314,Fuvahmulah,1,1,4.000,4.000,4.000
+GlobCurrent,islands,25,arrow,484,484,0,314,Huvadhu,272,4,1.000,2.000,2.750
+GlobCurrent,islands,25,arrow,484,484,0,314,Laamu,41,3,2.000,2.500,3.500
+GlobCurrent,islands,25,bracket,484,484,0,92,Addu,19,4,3.950,5.000,6.250
+GlobCurrent,islands,25,bracket,484,484,0,92,Fuvahmulah,65,4,3.000,3.750,4.750
+GlobCurrent,islands,25,bracket,484,484,0,92,Huvadhu,8,3,2.500,3.125,3.750
+GlobCurrent,islands,25,cross,484,404,0,71,Huvadhu,2,2,0.275,0.375,0.475
+GlobCurrent,islands,25,cross,484,404,0,71,Laamu,69,4,0.250,0.500,1.000
+GlobCurrent,islands,25,trough,484,484,0,5,Northern / central Chagos,5,3,4.000,4.250,4.900
+GLORYS,corals,5,arrow,484,484,165,212,Huvadhu,212,4,1.000,1.500,2.250
+GLORYS,corals,5,bracket,484,484,0,105,Addu,58,4,1.750,2.250,3.000
+GLORYS,corals,5,bracket,484,484,0,105,Fuvahmulah,47,4,1.500,2.000,2.600
+GLORYS,corals,5,trough,484,484,3,19,Northern / central Chagos,19,4,2.400,7.750,10.350
+GLORYS,corals,10,arrow,484,484,165,247,Huvadhu,247,4,1.000,1.500,2.000
+GLORYS,corals,10,bracket,484,484,0,155,Addu,82,4,1.750,2.250,2.750
+GLORYS,corals,10,bracket,484,484,0,155,Fuvahmulah,69,4,1.500,2.000,2.500
+GLORYS,corals,10,bracket,484,484,0,155,Huvadhu,4,1,2.000,2.125,2.250
+GLORYS,corals,10,trough,484,484,3,23,Northern / central Chagos,23,4,1.850,4.750,14.250
+GLORYS,corals,25,arrow,484,484,165,342,Huvadhu,342,4,0.750,1.250,1.750
+GLORYS,corals,25,bracket,484,484,0,321,Addu,85,4,1.600,2.000,2.750
+GLORYS,corals,25,bracket,484,484,0,321,Fuvahmulah,176,4,1.375,2.000,2.500
+GLORYS,corals,25,bracket,484,484,0,321,Huvadhu,60,4,1.250,1.750,2.250
+GLORYS,corals,25,cross,484,396,0,39,Huvadhu,16,4,0.250,0.250,0.500
+GLORYS,corals,25,cross,484,396,0,39,Laamu,23,4,0.250,0.250,0.500
+GLORYS,corals,25,trough,484,484,3,34,Northern / central Chagos,34,4,1.225,3.750,8.000
+GlobCurrent,corals,5,arrow,484,484,0,191,Huvadhu,191,4,1.750,2.500,3.500
+GlobCurrent,corals,5,bracket,484,484,0,42,Addu,20,4,4.250,5.000,6.525
+GlobCurrent,corals,5,bracket,484,484,0,42,Fuvahmulah,19,4,3.450,4.000,4.750
+GlobCurrent,corals,5,bracket,484,484,0,42,Huvadhu,3,2,3.550,3.750,4.750
+GlobCurrent,corals,5,cross,484,484,0,46,Laamu,46,4,0.250,0.750,1.000
+GlobCurrent,corals,5,trough,484,484,0,24,Northern / central Chagos,24,4,1.400,5.875,16.500
+GlobCurrent,corals,10,arrow,484,484,0,217,Huvadhu,211,4,1.500,2.500,3.250
+GlobCurrent,corals,10,arrow,484,484,0,217,Laamu,6,1,2.375,2.875,3.375
+GlobCurrent,corals,10,bracket,484,484,0,56,Addu,19,4,4.200,5.000,6.300
+GlobCurrent,corals,10,bracket,484,484,0,56,Fuvahmulah,34,4,3.500,4.000,5.000
+GlobCurrent,corals,10,bracket,484,484,0,56,Huvadhu,3,2,3.300,3.500,3.900
+GlobCurrent,corals,10,cross,484,472,0,55,Laamu,55,4,0.250,0.750,1.000
+GlobCurrent,corals,10,trough,484,484,0,28,Northern / central Chagos,28,4,1.525,4.500,14.875
+GlobCurrent,corals,25,arrow,484,484,0,324,Fuvahmulah,1,1,4.000,4.000,4.000
+GlobCurrent,corals,25,arrow,484,484,0,324,Huvadhu,282,4,1.000,2.000,2.750
+GlobCurrent,corals,25,arrow,484,484,0,324,Laamu,41,3,2.000,2.500,3.500
+GlobCurrent,corals,25,bracket,484,484,0,93,Addu,18,4,4.100,5.000,6.250
+GlobCurrent,corals,25,bracket,484,484,0,93,Fuvahmulah,67,4,3.000,3.750,4.600
+GlobCurrent,corals,25,bracket,484,484,0,93,Huvadhu,8,3,2.500,3.125,3.575
+GlobCurrent,corals,25,cross,484,396,0,77,Huvadhu,7,4,0.250,0.250,0.350
+GlobCurrent,corals,25,cross,484,396,0,77,Laamu,70,4,0.250,0.500,1.000
+GlobCurrent,corals,25,trough,484,484,0,36,Northern / central Chagos,36,4,0.875,4.625,16.000

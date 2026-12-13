@@ -1,0 +1,21 @@
+{
+  "post": "https://x.com/CyndiLHendry/status/507336973770838016",
+  "posted_utc": "2014-09-04T01:18:55Z",
+  "map_url": "https://maps.yahoo.com/map/?lat=-0.64003954319429&lon=73.10050740838051&t=h&bb=-0.6393328251669881%2C73.09953041374683%2C-0.640747602144847%2C73.10148440301418",
+  "center": [
+    73.10050740838051,
+    -0.64003954319429
+  ],
+  "box": [
+    73.09953041374683,
+    -0.640747602144847,
+    73.10148440301418,
+    -0.6393328251669881
+  ],
+  "width_m": 217.5,
+  "height_m": 156.44,
+  "centre_to_shore_m": 230.22096643709517,
+  "centre_over_mapped_reef": true,
+  "pct_viewport_intersecting_reef": 99.99999999999999,
+  "interpretation": "This is the viewport from a September 2014 link. Yahoo imagery and layer dates unknown."
+}

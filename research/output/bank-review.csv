@@ -1,0 +1,2 @@
+sign,row,col,x_m,y_m,lon,lat,depth_m,mean_horiz_error_m,slope_deg,background_mad_m,peak_m,core_m,core_even_m,core_odd_m,shoulder_m,annulus95_m,echo_change_db,score,flat,shape,echo,both,anchor_km
+1,228,840,8702.5,-2857.5,73.307365,1.29648,328.254517,7.380562,3.893434,0.474943,1.598854,1.617564,1.543986,1.709605,0.877073,0.846138,3.619048,3.250891,True,True,False,False,9.15962949578202

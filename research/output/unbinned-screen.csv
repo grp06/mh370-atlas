@@ -1,0 +1,4 @@
+region,band,n_use,n_bright,n_comparable,n_high,n_low
+bank,deep,178461,17813,772,32,3
+bank,shallow,1353591,357341,112804,647,775
+cross,deep,441456,79451,17104,159,153

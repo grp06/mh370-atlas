@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.10050740838051,
+          -0.64003954319429
+        ]
+      },
+      "properties": {
+        "name": "View centre",
+        "source": "https://x.com/CyndiLHendry/status/507336973770838016",
+        "notice": "Reference only. No wreck identification."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.10148440301418,
+              -0.640747602144847
+            ],
+            [
+              73.10148440301418,
+              -0.6393328251669881
+            ],
+            [
+              73.09953041374683,
+              -0.6393328251669881
+            ],
+            [
+              73.09953041374683,
+              -0.640747602144847
+            ],
+            [
+              73.10148440301418,
+              -0.640747602144847
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Linked view",
+        "source": "https://x.com/CyndiLHendry/status/507336973770838016",
+        "notice": "Reference only. No wreck identification."
+      }
+    }
+  ]
+}

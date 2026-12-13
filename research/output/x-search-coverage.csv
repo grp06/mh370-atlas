@@ -1,0 +1,25 @@
+batch,query,sort,window,pages_requested,pages_completed,api_rows_returned,duplicates_removed,outside_window_removed,unparseable_timestamps_removed,has_more,truncated_reason,estimated_cost_usd
+chagos,"""MH370"" ""Chagos"" (trench OR coordinates OR sonar OR impact OR hydrophone)",Latest,unbounded,1,1,6,0,0,0,True,page_limit,0.0009
+targets,from:AshtonForbes (Chagos OR Maldives) (coordinates OR trench OR radar OR map OR Kuda OR satellite),Latest,unbounded,2,2,11,0,0,0,True,page_limit,0.00165
+targets,"""MH370"" ""Maldives"" (DQA149 OR Maldivian OR radar OR Dash OR sighting)",Latest,unbounded,2,2,40,0,0,0,False,api_exhausted,0.006
+targets,"""MH370"" ""Diego Garcia"" (hydrophone OR seismometer OR HA08 OR acoustic)",Latest,unbounded,2,2,32,0,0,0,True,page_limit,0.0048
+targets,"""MH370"" (Chagos OR Kudahuvadhoo) (location OR latitude OR depth OR bearing OR longitude)",Latest,unbounded,2,2,5,0,0,0,False,api_exhausted,0.0009
+replies,conversation_id:2131828649040990428 (data OR sonar OR depth OR imagery OR satellite OR coordinates OR location OR search OR acoustic),Latest,unbounded,1,1,6,0,0,0,True,page_limit,0.0009
+replies,conversation_id:2121460616950907217 (satellite OR sonar OR depth OR coordinates OR imagery OR located),Latest,unbounded,1,1,2,0,0,0,True,page_limit,0.0003
+replies,conversation_id:2100059599424643466 (satellite OR sonar OR coordinates OR debris OR map),Latest,unbounded,1,1,7,0,0,0,True,page_limit,0.00105
+replies,"""MH370"" ""Kudahuvadhoo"" (DQA149 OR Dash OR airport OR Thimarafushi OR records)",Latest,unbounded,1,1,2,0,0,0,True,page_limit,0.0003
+coast,(MH370 OR MH17O) (Huvadhu OR Huvadhoo OR Huvadhuu OR Villingili OR Kooddoo OR Gaafu OR Thinadhoo),Latest,unbounded,1,1,20,0,0,0,True,page_limit,0.003
+coast,MH370 (Addu OR Fuvahmulah OR Fuvahmulaku OR Gan OR Hithadhoo) (found OR washed OR debris OR wreckage OR search OR fishermen),Latest,unbounded,1,1,5,0,0,0,True,page_limit,0.00075
+coast,"MH370 (""Salomon Atoll"" OR ""Peros Banhos"" OR ""Great Chagos Bank"" OR ""Blenheim Reef"" OR ""Egmont Islands"" OR ""Suvadiva"")",Latest,unbounded,1,1,0,0,0,0,False,api_exhausted,0.00015
+addu,"from:CyndiLHendry (Addu OR Maldives OR SAR OR ""73.1005"" OR ""0.6400"")",Latest,unbounded,1,1,0,0,0,0,False,api_exhausted,0.00015
+addu,"(Addu OR ""west of Addu"" OR ""SAR cross"" OR ""73.100507"") (from:CyndiLHendry OR to:CyndiLHendry OR ""mh370"") -Kuda",Latest,unbounded,1,1,12,0,0,0,True,page_limit,0.0018
+gaafu,"(""MH370"" OR ""MH 370"" OR ""Malaysian plane"") (""Huvadhu"" OR ""Huvadhoo"" OR ""Kooddoo"" OR ""NILANDHOO"" OR ""Gaafu Alifu"" OR ""Gaafu Dhaalu"" OR ""Dhaandhoo"" OR ""Gemanafushi"") -Kuda -Kudahuvadhoo -Kudahuvadhu",Latest,unbounded,1,1,1,0,0,0,True,page_limit,0.00015
+instruments,"(MH370 OR MH370x) (""Scott Reef"" OR ""Carlsberg Ridge"" OR ""IMOS"" OR ""Perth Canyon"") (hydrophones OR acoustic OR signal OR seismic OR earthquake OR Royer)",Latest,unbounded,3,1,0,0,0,0,False,api_exhausted,0.00015
+instruments,"(MH370 OR Maldives OR Suvadiva) (""Emirates Nile"" OR A8IF3 OR ""Pressure Drop"" OR PD20T201 OR ""531A728A"")",Latest,unbounded,3,3,60,0,0,0,True,page_limit,0.009
+instruments,"""MH370"" (Kudahuvadhoo OR KudaHuvadhu OR ""Chagos Trough"") (bathymetry OR multibeam OR shipwreck OR ""sea floor"" OR ""satellite image"" OR ""seabed"" OR hyperspectral)",Latest,unbounded,3,1,0,0,0,0,False,api_exhausted,0.00015
+early,"(""MH370"" OR ""missing plane"" OR ""Malaysian plane"") (Kudahuvadhoo OR Kudahuvadhu OR Huvadhu OR Dhaalu OR KudaHuvadhoo OR Thimarafushi OR Kooddoo) since_time:1394210460 until_time:1395100800",Latest,"2014-03-07 16:41 to 2014-03-18 00:00 UTC, end exclusive",3,1,0,0,0,0,False,api_exhausted,0.00015
+early,"(Maldives OR Maldivian) (""low flying"" OR ""low-flying"" OR ""big plane"" OR ""low aircraft"" OR ""huge plane"" OR ""debris"" OR ""loud noise"") since_time:1394210460 until_time:1395100800",Latest,"2014-03-07 16:41 to 2014-03-18 00:00 UTC, end exclusive",3,1,0,0,0,0,False,api_exhausted,0.00015
+early,"(MH370 OR ""missing plane"") (Addu OR Chagos OR ""near Maldives"") (saw OR found OR sighted OR debris OR fishermen OR locals) since_time:1394210460 until_time:1395100800",Latest,"2014-03-07 16:41 to 2014-03-18 00:00 UTC, end exclusive",3,1,0,0,0,0,False,api_exhausted,0.00015
+earlycheck,MH370 Maldives since_time:1394210460 until_time:1395100800,Latest,"2014-03-07 16:41 to 2014-03-18 00:00 UTC, end exclusive",2,2,1,0,0,0,False,api_exhausted,0.0003
+earlycheck,"""plane"" Kudahuvadhoo since_time:1394210460 until_time:1395100800",Latest,"2014-03-07 16:41 to 2014-03-18 00:00 UTC, end exclusive",2,1,0,0,0,0,False,api_exhausted,0.00015
+earlycheck,"MH370 ""Diego Garcia"" sighting since_time:1394210460 until_time:1395100800",Latest,"2014-03-07 16:41 to 2014-03-18 00:00 UTC, end exclusive",2,1,0,0,0,0,False,api_exhausted,0.00015

@@ -1,0 +1,17 @@
+start_utc,product_type,satellite_or_mission,orbit_track,beam,pass
+2014-07-27T13:27:25.450Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_044,ascending
+2014-08-07T13:27:25.868Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_044,ascending
+2014-08-18T13:27:26.272Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_044,ascending
+2014-08-29T13:27:26.082Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_044,ascending
+2014-09-09T13:27:26.692Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_044,ascending
+2014-09-20T13:27:27.276Z,TSX-1.SAR.L1b-Staring-Spotlight,TSX-1,52,spot_044,ascending
+2014-10-01T13:27:27.531Z,TSX-1.SAR.L1b-Staring-Spotlight,TSX-1,52,spot_044,ascending
+2014-10-01T13:27:37.822Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_043,ascending
+2014-10-09T00:56:52.435Z,TDM-CoSSC-DEM,TDM,166,,descending
+2014-10-09T00:56:58.730Z,TDM-CoSSC-DEM,TDM,166,,descending
+2014-10-09T00:57:05.730Z,TDM-CoSSC-DEM,TDM,166,,descending
+2014-11-11T00:57:12.080Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,166,spot_030,descending
+2014-11-14T13:27:27.478Z,TSX-1.SAR.L1b-Staring-Spotlight,TSX-1,52,spot_044,ascending
+2014-11-25T13:27:36.488Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_044,ascending
+2014-12-06T13:27:36.827Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_044,ascending
+2014-12-17T13:27:35.701Z,TSX-1.SAR.L1b-Staring-Spotlight,TDX-1,52,spot_044,ascending

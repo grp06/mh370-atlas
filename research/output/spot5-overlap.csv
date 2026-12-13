@@ -1,0 +1,37 @@
+scene,product,acquisition,trial,start_lon,start_lat,wind_mode,GlobCurrent_lon,GlobCurrent_lat,inside_by_m,GLORYS_lon,GLORYS_lat,outside_by_m,model_disagreement_km,cloud_code,stated_scene_cloud_pct,metadata,public_preview_url,download_url,asset_info
+002-003_S5_214-365-0_2014-03-12-05-05-30_HRG-2_A_DT_FB,URN:FEATURE:DATA:gdh:ddd2ec07-cc96-372c-9f0d-52538ea0dfb3:V1,2014-03-12T05:05:29Z,1727,73.0,-7.2,2,72.58212656464104,-7.726501197199796,7745.1824329929,72.85703935743666,-7.600039355499178,18958.264396158418,33.400806443657785,BBABABAB,3.0,https://geodes-portal.cnes.fr/api/stac/collections/SWH_SPOT5_L1/items/URN:FEATURE:DATA:gdh:ddd2ec07-cc96-372c-9f0d-52538ea0dfb3:V1,https://geodes-portal.cnes.fr/api/quicklook/URN:FEATURE:DATA:gdh:ddd2ec07-cc96-372c-9f0d-52538ea0dfb3:V1/files/723ec1798293e42d6350c22763cbc3dd?scope=gdh,https://geodes-portal.cnes.fr/api/download/URN:FEATURE:DATA:gdh:ddd2ec07-cc96-372c-9f0d-52538ea0dfb3:V1/files/16281e3913ad4cfd997b495f4c61b0b6,"File size: 118537896 bytes
+
+Is reference: false
+
+Is online: true
+
+Datatype: RAWDATA
+
+Checksum MD5: 16281e3913ad4cfd997b495f4c61b0b6"
+002-003_S5_214-365-0_2014-03-12-05-05-30_HRG-2_B_DT_FB,URN:FEATURE:DATA:gdh:33f0c081-805c-36bc-93bc-3bf23d652862:V1,2014-03-12T05:05:29Z,1727,73.0,-7.2,2,72.58212656464104,-7.726501197199796,7748.034497387474,72.85703935743666,-7.600039355499178,18955.42428735538,33.400806443657785,BBABABAB,3.0,https://geodes-portal.cnes.fr/api/stac/collections/SWH_SPOT5_L1/items/URN:FEATURE:DATA:gdh:33f0c081-805c-36bc-93bc-3bf23d652862:V1,https://geodes-portal.cnes.fr/api/quicklook/URN:FEATURE:DATA:gdh:33f0c081-805c-36bc-93bc-3bf23d652862:V1/files/aec3c59d34288d3750974cd8dd885d30?scope=gdh,https://geodes-portal.cnes.fr/api/download/URN:FEATURE:DATA:gdh:33f0c081-805c-36bc-93bc-3bf23d652862:V1/files/de210e6bbc911b20fda68df68283def9,"File size: 118510776 bytes
+
+Is reference: false
+
+Is online: true
+
+Datatype: RAWDATA
+
+Checksum MD5: de210e6bbc911b20fda68df68283def9"
+003-003_S5_214-365-1_2014-03-12-05-05-38_HRG-2_A_DT_FB,URN:FEATURE:DATA:gdh:6ce5c18b-a7c2-3f7d-9ed3-e0785500896f:V1,2014-03-12T05:05:30Z,1727,73.0,-7.2,2,72.5821258768637,-7.72650332210722,7746.346375560574,72.85703761122727,-7.6000403510552745,18958.747279542535,33.400752595275755,BBABABAB,2.0,https://geodes-portal.cnes.fr/api/stac/collections/SWH_SPOT5_L1/items/URN:FEATURE:DATA:gdh:6ce5c18b-a7c2-3f7d-9ed3-e0785500896f:V1,https://geodes-portal.cnes.fr/api/quicklook/URN:FEATURE:DATA:gdh:6ce5c18b-a7c2-3f7d-9ed3-e0785500896f:V1/files/fcba701e61d4e96cf0aad1017af182ac?scope=gdh,https://geodes-portal.cnes.fr/api/download/URN:FEATURE:DATA:gdh:6ce5c18b-a7c2-3f7d-9ed3-e0785500896f:V1/files/57d008389b8478254c1fba076c36c244,"File size: 118384689 bytes
+
+Is reference: false
+
+Is online: true
+
+Datatype: RAWDATA
+
+Checksum MD5: 57d008389b8478254c1fba076c36c244"
+003-003_S5_214-365-1_2014-03-12-05-05-38_HRG-2_B_DT_FB,URN:FEATURE:DATA:gdh:b399ba5e-d57a-31a2-a389-3b65c3006282:V1,2014-03-12T05:05:30Z,1727,73.0,-7.2,2,72.5821258768637,-7.72650332210722,7749.194578406838,72.85703761122727,-7.6000403510552745,18955.911054382013,33.400752595275755,BBABABAB,2.0,https://geodes-portal.cnes.fr/api/stac/collections/SWH_SPOT5_L1/items/URN:FEATURE:DATA:gdh:b399ba5e-d57a-31a2-a389-3b65c3006282:V1,https://geodes-portal.cnes.fr/api/quicklook/URN:FEATURE:DATA:gdh:b399ba5e-d57a-31a2-a389-3b65c3006282:V1/files/aaa4d35566c35362ace6d4f06187a624?scope=gdh,https://geodes-portal.cnes.fr/api/download/URN:FEATURE:DATA:gdh:b399ba5e-d57a-31a2-a389-3b65c3006282:V1/files/c560c7eb4994193884335b2c23303c2c,"File size: 118359919 bytes
+
+Is reference: false
+
+Is online: true
+
+Datatype: RAWDATA
+
+Checksum MD5: c560c7eb4994193884335b2c23303c2c"

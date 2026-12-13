@@ -1,0 +1,4 @@
+location,museum_report_322,lon,lat,reported_m,cell_depth_m,width_ground_m,mean_7x7_m,comment
+IOS-001,p. 8,89.38472222222222,-37.67166666666667,3900,3772.8,118.88,3774.3,Context only. Position and raster resolution inadequate for target validation.
+IOS-001-alt,"pp. 28, 31",89.03333333333333,-37.666666666666664,3900,3672.2,118.89,3674.5,Context only. Position and raster resolution inadequate for target validation.
+IOS-002,p. 33,88.98722222222223,-37.89111111111111,3700,3680.0,118.53,3681.8,Context only. Position and raster resolution inadequate for target validation.

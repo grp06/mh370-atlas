@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="referrer" content="no-referrer"><title>MH370 | Maldives and Chagos evidence atlas</title><style>__STYLE__</style></head>
+<body><a class="skip" href="#places">Skip to the search</a>
+<header class="mast"><div class="wrap">
+<a class="mark" href="#places"><svg class="swirl" viewBox="0 0 34 30" fill="none" stroke="#69e3d3" stroke-width="1.6" aria-hidden="true"><path d="M1 8C11 -6 16 20 33 4 M1 14C11 0 16 26 33 10 M1 20C11 6 16 32 33 16 M1 26C11 12 16 38 33 22"/></svg>MH370 &nbsp;/&nbsp; FIELD ATLAS</a>
+<nav aria-label="Contents"><a href="#places" class="current">Locations</a><a href="#timing">Timing</a><a href="#sonar">Sonar</a><a href="#imagery">Imagery</a><a href="#sound">Sound</a><a href="#drift">Drift</a><a href="#sources">Sources</a></nav></div></header>
+<noscript>Open this file in a browser with JavaScript enabled to use the embedded maps, imagery and measurements. The companion PDF contains the findings.</noscript>
+<main>
+<section id="places" class="hero night"><div class="wrap heroGrid">
+<div>
+<div class="tag">Indian Ocean &nbsp; / &nbsp; 12 December 2026</div>
+<h1>MH370 near the Maldives <span class="line">and Chagos</span></h1>
+<p class="sub"><strong>I found no identifiable wreckage.</strong> The strongest evidence against this location comes from the timing of the aircraft’s satellite signals.</p>
+<p class="summary">The closest point in the charted Chagos Trough was about <strong>3,391 km</strong> from the positions allowed by the 00:19 UTC signal. I also checked the proposed locations directly. One ship collected useful sonar near an earlier hand-drawn X in the Maldives. Its track missed the trough.</p>
+<div class="pick"><div class="mini">Explore a location</div><div class="switch" id="sitePicker" role="group" aria-label="Select a location"></div></div>
+<div class="locread" id="siteInfo" aria-live="polite"></div>
+<div class="cites">__REF:gaz,xearly,xlater,xclaim__</div>
+<details><summary>Why there are four search areas</summary>
+<p>The <a data-ref="xclaim">December suggestion</a> gave a region. I reconstructed the earlier X, the later arrow tip and the later slanted bracket separately. The bracket ends about 236 km north of the gazetteer’s northern limit. The trough is also called the Chagos Trench.</p>
+<p>I fitted a Web Mercator scale and offset using eight <a data-ref="geonames">island controls</a> on each image. The root mean square residuals were 0.60 and 0.82 km. They measure map alignment only. The hand-drawn marks have much larger, unknown uncertainty. I chose broad rectangles to test each lead.</p>
+<div class="scroll"><table class="tablebox"><thead><tr><th>Box</th><th>Longitude</th><th>Latitude</th></tr></thead><tbody>
+<tr><td>Early X</td><td>72.65–73.75°E</td><td>1.00–1.70°N</td></tr>
+<tr><td>Arrow</td><td>74.00–74.70°E</td><td>0.55–1.25°N</td></tr>
+<tr><td>Bracket</td><td>74.50–75.35°E</td><td>1.15°S–0.40°N</td></tr>
+<tr><td>Trough</td><td>73.00–74.50°E</td><td>9.00–3.00°S</td></tr></tbody></table></div>
+</details>
+</div>
+<div><div class="switch locatorCtrl" id="locMode" role="group" aria-label="Map background"><button aria-pressed="true" data-k="depth">Water depth</button><button aria-pressed="false" data-k="tid">Survey sources</button></div>
+<figure><div class="locator" id="locMap"><img id="locatorImg" width="840" height="1855" alt="Map from Kudahuvadhoo to Diego Garcia showing the three drawn targets, the research ship track, the trough and the proposed C1 sound location."><span class="map-dot" id="locDot"></span></div>
+<figcaption id="locKey"></figcaption></figure></div>
+</div></section>
+<section id="timing" class="section"><div class="wrap">
+<div class="eyebrow">01 &nbsp; / &nbsp; Flight evidence</div><h2>Could the aircraft have reached the islands?</h2>
+<p class="intro">A radio signal takes longer to return from an aircraft farther from the satellite. Each measured delay puts the aircraft somewhere on a ring. I used the entire ring, allowing any heading and either hemisphere.</p>
+<figure><div class="frame widescroll"><img data-fig="timing" alt="Two satellite timing rings across the Indian Ocean. Dashed lines show shortest distances from the reported witness and acoustic locations to the respective rings."></div>
+<figcaption>On 8 March 2014 the nearest points were far to the east. Dashed lines mark minimum distances, not flight paths. The display stretches longitude to show both comparisons. Distances use the WGS 84 ellipsoid. <span class="mobile-note">Scroll sideways inside wide figures for more detail.</span></figcaption></figure>
+<div class="cols mt">
+<div><h3>The Kudahuvadhoo sighting</h3>
+<p>Residents described a loud, low aircraft flying southeast around 06:30 local time. I gave it the full time available from the earlier, ordinary 00:10:59.928 UTC signal. Even the nearest possible starting point was 3,887 km away.</p>
+<p>The island’s southeast bearing is ambiguous. Thimarafushi Airport lies 58 km away at 151.1°. The south end of the drawn bracket lies at 151.4°. A local airline executive said a red-and-white Dash 8 landed there at 06:33. I couldn’t verify the airport log or identify what the witnesses saw.</p>
+<div class="cites">__REF:witness,abc__</div></div>
+<div class="data-box"><div class="row between"><label class="mini" for="witnessTime">Maldives time · UTC+5</label><output id="clock" class="clock" for="witnessTime">06:30</output></div>
+<input id="witnessTime" type="range" min="375" max="480" value="390" step="1"><div class="sliderends"><span>06:15</span><span>08:00</span></div>
+<div id="speed" class="speed">2,952 km/h</div><div class="note">Minimum average ground speed</div>
+<p class="small" id="timeRead"></p><p class="explain">Even at 08:00, the calculation requires about 1,380 km/h. A delayed recollection within this window cannot bridge the gap for a Boeing 777.</p>
+</div></div>
+<details><summary>Check the timing calculation and its assumptions</summary>
+<p>I reconstructed the satellite’s Earth-fixed position from the published positions and velocities, then solved for the distance to the aircraft. With time in microseconds and range in km, that distance is <strong>0.299792458 × (timing offset − fixed bias) ÷ 2 − satellite-to-Perth range</strong>. I traced points at that range on WGS 84 and minimized the surface distance from each location to the ring.</p>
+<p>The 17 known ground transmissions at Kuala Lumpur gave a bias of −495,679.26 µs, close to Inmarsat’s −495,679 µs. The largest equivalent range error in that check was 8.9 km. The regular signal measured 18,040 µs. For the 00:19:29.416 UTC log-on request I applied the published 4,600 µs correction to 23,000 µs. Boeing’s alternative value of 18,440 µs moves the result by about 8 km.</p>
+<p>The main figures use 10 km altitude. I also used 0 and 13 km. Even at sea level, shortening the last measured slant range by 50 km leaves the entire 72–76.5°E, 9.5°S–3°N corridor more than 3,100 km from the ring. This deliberate stress test is wider than the calibration scatter. The computation assumes the recorded signals came from MH370’s terminal and the published satellite geometry is valid. It uses no Doppler-derived direction, fuel limit or selected southern route.</p>
+<div class="cites">__REF:logs,inmar,boeing__</div></details>
+</div></section>
+<section id="sonar" class="section night"><div class="wrap">
+<div class="eyebrow">02 &nbsp; / &nbsp; Seafloor search</div><h2>Where the ship actually looked</h2>
+<p class="intro">On 5 April 2020 the survey vessel <i>Pressure Drop</i> crossed the channel between Laamu and Huvadhu. Its sonar came within about half a kilometre of the reconstructed X. The uncertainty in placing that mark is larger than the gap.</p>
+<figure><div class="frame widescroll"><img data-fig="swath" alt="A single sonar swath approaches the drawn X and narrows over a bank with a crest about 279 metres deep."></div><figcaption>Only coloured seafloor has accepted measurements. The anchor and scale are plotted in a rotated local projection. No data have been painted into unsounded water. The ship’s nearest accepted sounding was 1,679 m deep.</figcaption></figure>
+<div class="metrics"><div class="metric"><b class="big">17,188,781</b><span>accepted depth returns across 63 selected files</span></div><div class="metric"><b class="big">441,456</b><span>accepted returns within 5 km of the early X</span></div><div class="metric"><b class="big">0</b><span>in the arrow, bracket or trough boxes</span></div></div>
+<div class="cols mb"><div><h3>Two checks at different scales</h3><p>I screened 25 m bins for compact rises with stronger echoes. Twenty-four passed across the full transit. Six depressions also passed the same test in reverse. A separate check of individual returns found two raised patches within 5 km of the early X. Neither shows identifiable aircraft structure.</p></div>
+<div><h3>Why a blank area tells us little</h3><p>In 10,000 random placements inside that 5 km circle, 65% of 65 × 12 m rectangles contained no accepted sounding centres. This tests survey geometry alone. Real beams cover an area, and fragmented debris could be far smaller.</p></div></div>
+<div class="lab">
+<div class="gridtools"><div class="field"><label class="mini" for="gridSite">Inspect the survey</label><select id="gridSite"><option value="U01">U01 · Brighter patch near X</option><option value="U02">U02 · Broader rise near X</option><option value="cross">Gap beside the early X</option><option value="bank">Shallow bank · 5 m bins</option><option value="W19">W19 · 24 km from X</option><option value="W03">W03 · 218 km from X</option></select></div>
+<div class="switch" id="gridMode" role="group" aria-label="Sonar measurement"><button data-k="depth" aria-pressed="false">Depth</button><button data-k="relief" aria-pressed="true">Local relief</button><button data-k="echo" aria-pressed="false">Echo strength</button><button data-k="pings" aria-pressed="false">Ping count</button></div></div>
+<div class="gridview" id="gridView" tabindex="0" role="group" aria-label="Sonar measurements. Move the pointer, tap a cell or use the arrow keys to inspect a bin."><img id="gridImg" alt="Selected sonar measurement grid. Grey areas have no accepted depth returns."><div id="gridMark" class="map-dot"></div><div id="probe" class="probe" hidden></div></div>
+<div class="row between gridkey"><div class="ramp"><span id="vmin"></span><i id="ramp"></i><span id="vmax"></span></div><span id="gridScale"></span><span><i class="nodata"></i> No data</span></div>
+<div class="readout" id="pointRead">Move over the grid or tap it to inspect measured values.</div>
+<p id="gridMeaning" class="w-caption"></p><h3 class="site-head" id="gridTitle"></h3><div id="gridText" class="atlas-note"></div>
+<figure id="pingFigure"><div class="frame widescroll"><img id="pingImage" alt="The same accepted returns coloured by rise above the local plane, calibrated echo and recording time."></div><figcaption id="pingText"></figcaption></figure></div>
+<div class="cites">__REF:ngdc,file,survey,carls,kongs__</div>
+<details><summary>How strong is the brighter patch near the X?</summary>
+<p>The ship’s <a data-ref="survey">2020 report on page 5</a> lists no nameable feature. That does not tell us whether anyone noticed this patch. In 2022, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11267481/" target="_blank" rel="noopener">Nekton mapped Satho Raha</a> in the same channel. I could not verify a crossing of U01. I found no prior published identification of this return and cannot claim priority.</p>
+<p>U01 is about 3.57 km south of the approximate X. Its central 32 m radius contains 43 accepted returns, seven ping records and one flagged return. The records group into four closely timed pairs or singletons spanning 14.1 seconds. The amplitude is about 17 dB stronger than similar-angle returns in the 96–216 m reference ring. A robust plane fitted to six different rings gives median heights of 6.1–8.1 m.</p>
+<p>The surrounding data are uneven. Within 125 m there are 179 rejected returns. The median reported horizontal error in the core is 45.5 m. At 1,895 m depth and a 37° beam angle, a nominal 1° × 2° beam projects to roughly 41 × 104 m over flat bottom. This is an angular scale estimate. The actual detection footprint also depends on pulse, slope and processing. It would be misleading to trace an aircraft outline through these samples.</p>
+<p>With a looser relief threshold, ten other compact rises along the transit also show at least 12 dB of added echo. U01 falls below the original gridded threshold at 2.85 rather than 3 local spreads. U02 passes the shape check but has a gridded echo contrast of only 3.29 dB. The individual-return search selects different features. Neither test is a validated wreck classifier.</p></details>
+__SCAN__
+<details><summary>Screening, controls and excluded measurements</summary>
+<p>I decoded 17,671,680 processed EM 124 beam records and retained positive depths with no ignore bit on the ping or beam. I located each return from the ship’s position, heading and offsets, then subtracted the per-file median amplitude at each whole-degree beam angle. There are 4,178,923 occupied 25 m cells. Only 160,985 have three or more ping records. Cell size is a binning choice, not a claim about resolution.</p>
+<p>I tested local relief against a fitted plane 100–187.5 m from each peak, with at least 2 m central rise, slope up to 6°, limited surrounding relief, three robust spreads in both interleaved ping sequences and at least 4 dB of added echo. The sequences share one passage. Of 97 raised and 71 depressed shape matches, 24 and six also passed the echo check. I examined all 30 and 116 groups of excluded returns without restoring the exclusions.</p>
+<p>The second search checked about 1.97 million accepted returns within 5 km and around the adjacent bank. It compared individual bright returns with a local plane, then grouped those supported by at least three ping records. It produced 29 raised and 14 depressed groups, including U01 and U02. Many bank features lie near the edge of the swath or repeat along the scan lines. A separate 5 m bank grid yielded no joint hit. The two searches overlap.</p>
+</details>
+<details><summary>Independent coverage and the historical sounding table</summary>
+<p>I tested the public NOAA raw and processed multibeam, side-scan and trackline catalogues, GMRT tracks, and file endpoint segments for cruises SO236 and SO303. I found no independent pass through U01 or U02. The nearest historical NOAA bathymetry line in the query, Argo’s 1964 DODO08AR, runs about 6.3 km from U01.</p>
+<p>Of 51 historical bathymetry lines in the wider corridor, 20 cross the gazetteer box for the trough. The latest of those ended in 1996. A crowdsourced line from 2026 fell east of all four boxes. NOAA’s water column sonar catalogue returned no point, line or polygon intersections in the corridor. This describes those public catalogues only.</p>
+<div class="cites">__REF:ntracks,ncsb,nwcd__</div>
+<figure class="illus"><img data-fig="amra-1902" alt="Scanned 1902 sounding table for the One and Half Degree Channel with geographical coordinates and depths in fathoms."><figcaption>On 2 January 1902 the <i>Amra</i> sounded the same channel. I transcribed five positions from the original table. No. 26 is 16.5 km from U01. Neither historical line resolves the patch.</figcaption></figure>
+<p>The GEBCO 2026 source grid identifies 98.87% of the trough box as gravity-guided interpolation and the remaining 1.13% as constrained by soundings. No cells in that box have the multibeam code. About 110 km to the east is a distinct swath. Of 998 intermediate positions along lines connecting three SONNE SO259 stations, 932 land in cells newly coded as multibeam between the 2022 and 2023 grids. That strongly suggests the 2017 transit. The cell provenance is unconfirmed and I did not obtain the request-only raw data.</p>
+<p>I also tried to calibrate the screen against two historical wrecks found during the official search far to the south. The Western Australian Museum report gives two positions for IOS-001 about 31 km apart. At IOS-002 the public depth grid reads 3,680 m, close to the reported 3,700 m. Each pixel spans about 119 m there. I could verify footprints of finer surveys but could not retrieve their pixels. Neither comparison establishes a detection rate.</p>
+<div class="cites">__REF:amra,gebco,gmrt,sonne,bsh,wam,aussurvey__</div></details>
+</div></section>
+<section id="imagery" class="section"><div class="wrap">
+<div class="eyebrow">03 &nbsp; / &nbsp; Satellite imagery</div><h2>What was visible at the surface?</h2>
+<p class="intro">Cloud and gaps blocked much of the view on 8 March. I compared the first week of daylight, infrared and night imagery, then screened later, finer images along plausible drift paths. No image showed a recognizable piece of the aircraft.</p>
+<div class="ocean">
+<figure class="earthPlot" id="surfaceFrame"><canvas width="1200" height="800" id="earthCanvas" class="earthCanvas" aria-label="Satellite view over the selected search area"></canvas>
+<div class="row between mt" style="margin-top:11px"><div class="small" id="earthPosition"></div><label class="small"><input type="checkbox" checked id="showAreas">Show boxes</label></div><figcaption id="earthCaption"></figcaption><div id="sourceLinks" class="cites"></div></figure>
+<div class="earthcontrols">
+<div class="field widefield"><div class="mini">March 2014 &nbsp; / &nbsp; UTC</div><div id="earthDay" class="week" role="group" aria-label="Imagery date"></div></div>
+<div class="field"><label class="mini" for="layer">Sensor and band</label><select id="layer"></select></div>
+<div class="field"><label class="mini" for="earthRegion">Viewing area</label><select id="earthRegion"><option value="north">All northern marks</option><option value="cross">Early X</option><option value="arrow">Arrow</option><option value="bracket">Bracket</option><option value="C1">C1 area</option><option value="upper">Northern trough</option><option value="lower">Southern trough</option><option value="full">Full corridor</option></select></div>
+<div id="cloud" class="cloud"></div><p class="hint" id="sensorNote"></p></div></div>
+<div class="cols mt"><div><h3>What the cloud maps show</h3><p>The Terra daytime cloud product had no valid bins in the bracket on 8 March. Aqua reported 100% mean cloud there, 99.5% in the early X box and 74.8% over the trough. Those averages say little about any single 15 m patch.</p></div><div><h3>What a light means</h3><p>VIIRS recorded isolated night lights as well as bright clouds. I checked adjacent nights and looked for historical vessel and radar data. I found no independently verified ship track or radar scene that ties a light, slick or object in these areas to the flight.</p></div></div>
+<div class="cites">__REF:worldview,grid,xboats__</div>
+__SHIP__
+<div class="ruler"></div><h3>Small bright spots appear before and after the flight</h3>
+<p class="note mb">Each image is a 1.515 km square of Landsat 8 panchromatic data at 15 m per pixel. The three examples show different locations and have independent contrast stretches. The brackets centre the selected pixels.</p>
+<div class="panels">
+<figure><h4>6 March · Before</h4><img data-fig="pan-20140306" alt="Bright four-pixel point in a control image acquired two days before the disappearance."><figcaption>Early X window, #696. A four-pixel spot with a faint streak, two days before the disappearance.</figcaption></figure>
+<figure><h4>13 March · Five days later</h4><img data-fig="pan-20140313" alt="Compact, bright target found west of the Maldives on 13 March."><figcaption>West of the islands, #67. A bright 18-pixel group. Its shape and brightness do not establish what it is.</figcaption></figure>
+<figure><h4>22 March · Two weeks later</h4><img data-fig="pan-20140322" alt="Four-pixel bright feature in the early X search window on 22 March."><figcaption>Early X window, #11. Four pixels passed the brightness threshold. Near and shortwave infrared also brightened.</figcaption></figure>
+</div>
+<details><summary>Could satellite radar see through the cloud?</summary>
+<p>I checked the German Aerospace Center’s EOWEB guest catalogue. Between 8 and 24 March, the search returned no products for 71–77°E and 10°S–4°N. Widening the area to 68–80°E and 13°S–6°N and the dates to 7–31 March also returned none.</p>
+<p>I checked whether the catalogue was working. In the original rectangle a full-year search returned 16 radar products, the earliest on 27 July. For 7–31 March a much larger area extending to 115°E and 48°S returned nine pages, including TerraSAR-X and TanDEM-X records. These results describe the guest catalogue only. Canada’s RADARSAT-2 raw catalogue required authentication. I could not establish whether it had relevant images.</p>
+<p>Satellite radar could help investigate a large floating object, a vessel or an area of unusually smooth water. It cannot image an aircraft on this deep seafloor.</p>
+<div class="cites">__REF:dlr,dlrfaq,eodms__</div></details>
+<details><summary>Image coverage, dates and detection limits</summary>
+<p>The viewer contains 56 daily NASA GIBS views at eight band combinations or products, plus three NOAA infrared composites. The displayed images are reduced for offline use. The GIBS requests in the archive retrieve the larger sources. The first daytime MODIS passes intersecting the respective boxes were around 06:10–06:20 UTC for Terra and 09:05–09:15 for Aqua. Noon and night mosaics are not simultaneous. The infrared grids combine observations around the stated hour.</p>
+<p>I found no Landsat 8 scene overlapping a fixed box during 8–14 March in the USGS query. NASA’s ASTER Level 1A and 1T queries also returned no granules. I extended the Landsat search westward, intersected model paths with scene footprints and checked repeat coverage. I couldn’t verify a useful commercial high-resolution image, a radar acquisition or an individual AIS track at the marks around the loss. This leaves major gaps.</p>
+<p>Ten image windows contained 181.9 million non-fill panchromatic pixels. A local ocean-background filter admitted 102.4 million, including the control. Three windows contributed none. I used contrast, area, background variation, cirrus and infrared measurements to narrow 8,343 bright peaks to 118 cutouts for visual review. There were 54 before and 64 after the disappearance. No reliable detection rate can be inferred for small, discoloured, partly submerged or cloud-covered material. Optical imagery cannot see a wreck in kilometres of water.</p>
+<p>I screened 598 catalogue records from NASA’s EO-1 ALI and Hyperion instruments across 71–77°E and 10°S–4°N. The 577 distinct scene identifiers dated from 2002 to 2012. None covered the relevant dates. The separate Addu comparison below adds three Landsat views outside the open-water test.</p>
+<div class="cites">__REF:landsat,sample,aster,ali,hyperion__</div></details>
+__CUTOUTS__
+__ADDU__
+</div></section>
+<section id="sound" class="section"><div class="wrap">
+<div class="eyebrow">04 &nbsp; / &nbsp; Acoustic evidence</div><h2>Could the sound point to the trough?</h2>
+<p class="intro">An archived report by oceanographer Jean-Yves Royer gives one possible source at 3.445°S, 74.087°E. It is labelled C1. Its bearing looks promising until the origin time is checked against the flight record.</p>
+<div class="metrics"><div class="metric"><b class="big">00:33:43.5</b><span>estimated C1 origin time, UTC</span></div><div class="metric"><b class="big">14 min 14 s</b><span>after the 00:19 log-on request</span></div><div class="metric"><b class="big">15,890 km/h</b><span>minimum speed over 3,770 km</span></div></div>
+<div class="cols">
+<div><h3>One arrival, several possible origins</h3><p>C1 is at a calculated bearing of 300.94° from the Cape Leeuwin receiver, inside the reported 301.6° ± 0.75° sector. The sound arrived there at about 01:34 UTC. That is roughly an hour after its proposed source time.</p><p>The same Australian observation can be paired with different sounds elsewhere. Royer favoured C2, far to the south, based on signal similarity. It falls outside that bearing sector. Neither association identifies the aircraft.</p></div>
+<div><h3>A separate local check</h3><p>I processed four hours of vertical ground motion at five land stations. For the nearest two I also checked 7 and 9 March. At a nominal 1.5 km/s through water, a C1 signal might reach the Maldives around 00:38:45 and Diego Garcia around 00:39:00.</p><p>The strongest five-second fluctuations in each ±30 second window ranked around the 32nd percentile for comparable windows on 8 March. Neither was unusual. A weak underwater event might never register on a land instrument.</p></div>
+</div>
+<figure class="mt"><div class="frame widescroll"><img data-fig="seismic" alt="Band-limited seismic motion at KAAM and DGAR around a nominal water-wave arrival from C1, with 7 and 9 March comparison traces."></div><figcaption>Vertical ground motion, 2–7 Hz. Each trace uses the median of its own four-hour record as the reference. Shading shows the tested interval. These instruments do not replace the restricted Diego Garcia hydrophone waveforms.</figcaption></figure>
+<div class="cites">__REF:royer,atsb,kaam,dgar,hydro__</div>
+<details><summary>What can and cannot be inferred from this signal</summary>
+<p>The Royer report’s table 5 pairs the C1 origin with a 01:34:31.19 UTC pick at H01W1. Other publications use a slightly different pick near 01:34:50. I checked both, varied propagation speed and bearing, and kept the proposed origins separate. A signal direction by itself gives no unique distance. Royer’s C2 association, at 26.469°S, 80.952°E and 00:57:32.4 UTC, would still require at least 2,283 km/h from the log-on ring.</p>
+<p>For the ground-motion check I compared the peak of a moving five-second RMS envelope with peaks in windows of equal length, shifting the assumed origin by one second at a time from 00:10 to 03:30 UTC. Overlapping windows are correlated. The percentile is descriptive, not a significance test. The archive includes different bands and window lengths. I did not obtain sample-level CTBTO data or calibrate water-to-ground conversion at the islands.</p>
+<div class="cites">__REF:curtin,chain,xhydro__</div></details>
+__IMOS__
+</div></section>
+<section id="drift" class="section"><div class="wrap">
+<div class="eyebrow">05 &nbsp; / &nbsp; Ocean drift</div><h2>Two buoys moved very differently</h2>
+<p class="intro">A real buoy just east of the Maldives moved about 1,260 km west in 14 days. A second near the southern trough ended just 36 km from its start. The difference changes where to look for floating material.</p>
+<div class="lab night">
+<div class="driftbar">
+<div class="field"><label for="driftModel" class="mini">Ocean current model</label><select id="driftModel"><option value="0">GLORYS · 1/12°</option><option value="1">GlobCurrent · 1/4°</option></select></div>
+<div class="field"><label for="wind" class="mini">Floating object</label><select id="wind"><option value="0">Current alone</option><option value="1">Plus 1.2% of wind</option><option value="2">Angled wind drift</option><option value="3">Plus 3% of wind</option></select></div>
+<div class="field"><div class="row between"><label class="mini" for="driftDay">Day <span id="dNum">14</span></label><span class="pill" id="driftDate">22 March</span></div><input type="range" min="0" max="14" step="1" value="14" id="driftDay"></div></div>
+<canvas class="chart" id="driftChart" width="1500" height="735" aria-label="Daily simulated surface-float positions and two observed NOAA buoy tracks in the western Indian Ocean."></canvas>
+<div class="key"><span style="--color:#65ebd4">Early X</span><span style="--color:#beb1ff">Arrow</span><span style="--color:#ffbf71">Bracket</span><span style="--color:#70b8ff">Trough</span><span style="--color:#fff">Observed buoy</span><span style="--color:#ef9ec6">Model buoy</span></div>
+<div id="buoyStats" class="statbar"></div><p id="driftRead" class="w-caption"></p></div>
+<p class="small">Each colour starts with 121 grid points. Faint lines show sampled paths and dots show every active position. White tracks use six-hour NOAA fixes. Dashed pink tracks use the model current with no added wind, regardless of the floating-object setting. These are drifting buoys with submerged drogues. A piece of aircraft can behave differently.</p>
+<div class="cols mt"><div><h3>Check the model against the buoys</h3><p>At day 14 the northern buoy exposed a large difference. GlobCurrent missed its position by 647 km and GLORYS by 101 km. The corresponding southern errors were 43 and 38 km. I used both current fields to choose image windows and kept their disagreements visible.</p></div>
+<div><h3>Test the object reported at Baarah</h3><p>Photos show a metal sphere reportedly recovered in the northern Maldives around 24–25 March. I found no traceable aircraft identifier. None of the daily positions from 1,936 forward paths per model came within 100 km of Baarah during the first 17 days. The closest recorded approach was 510 km.</p></div></div>
+<figure><div class="frame widescroll"><img data-fig="coast" alt="Paths drifting forward from the four proposed areas and backward from offshore seed points around Baarah, with observed buoys overlaid."></div><figcaption>Illustrative GLORYS paths for all four drift laws, sampled for readability. Pink traces run backward 16 days from offshore near Baarah. The surviving backtracks ended at least 409 km from the test boxes across both start dates and both models. A backward calculation cannot reconstruct an object’s actual journey.</figcaption></figure>
+<div class="cites">__REF:buoy,buoy2,glorys,glob,ba__</div>
+__PASSES__
+__COLVO__
+<details><summary>Réunion, the confirmed flaperon and the limits of long drift estimates</summary>
+<p>The flaperon found on Réunion on 29 July 2015 was confirmed as part of MH370. I found no confirmed Maldivian item in Malaysia’s recovery summary. I tested whether broad transport to Réunion alone could distinguish starting areas.</p>
+<div class="scroll"><table><thead><tr><th>Starting area</th><th>Runs</th><th>Within 100 km</th><th>Active on day 508</th></tr></thead><tbody>__DRIFTTABLE__</tbody></table></div>
+<p>These are counts across assumed scenarios, not probabilities. The long run uses GlobCurrent only. The comparison segment spans 32–38°S on the 00:19 ring. Each count records a daily approach to a point near Sainte-Marie, not arrival at the beach on the discovery date. A large share of tracks stopped at a land mask or model boundary. The comparison is too sensitive to these losses and to object behaviour to rank crash locations.</p>
+<p>Each experiment used four six-hour midpoint integration steps per day. The four drift laws use the surface current alone, add 1.2% or 3% of 10 m wind speed downwind, or turn the entire wind contribution (1.2% of wind speed plus 0.1 m/s) 20° left of downwind. I did not model breakup, shore trapping, refloating, wave-by-wave drift or the sphere’s buoyancy. Of the 1,936 fine-grid forward runs, 168 stopped before day 17. Reverse runs used 864 offshore seeds per model per date.</p>
+<div class="cites">__REF:debris,panels,wind__</div></details>
+</div></section>
+<section id="sources" class="section sources"><div class="wrap"><div class="eyebrow">06 &nbsp; / &nbsp; Evidence record</div>
+<h2>What would change the assessment?</h2>
+<div class="cols"><div><h3>For the seabed features</h3><p>An older or independent high-resolution crossing of the two patches would be valuable. The most useful missing record is the native EM 124 data for 05:33–05:37 UTC on 5 April 2020, especially seabed imagery, water-column samples and cleaning history for segment 0177.</p></div>
+<div><h3>For an MH370 connection</h3><p>A traceable part, diagnostic wreck imagery, or independently verified evidence that explains the satellite timing conflict would matter. The present observations do not justify sending a recovery vessel to these coordinates.</p></div></div>
+<p class="note">This is an independent public-data search. It does not establish an exact crash site, rule out every object on the seafloor or replace a dedicated underwater survey. No private survey was commissioned and no agency was contacted.</p>
+<h3 class="mt mb">Sources and retrieval notes</h3>
+<div id="references">__SOURCES__</div>
+<details><summary>Search record for X and Parallel</summary>
+<p>TwitterAPI.io returned 210 rows on 31 pages across 24 Latest queries. I counted 186 distinct posts after removing 24 duplicate appearances, nine across queries within batches and 15 between runs. No timestamps were discarded. Twelve queries hit a page limit and twelve exhausted the provider results. The successful-page estimate was $0.03315. These results are a sample of public posts. A later check for prior reports used three more unbounded Latest queries. Four pages returned 11 distinct posts, three seen earlier. All three queries reached the end of the provider results. The additional estimate was $0.0021.</p>
+<p>Eighteen searches were unbounded. For a separate check, six searches covered takeoff through 17 March, before the widely reported island sighting. They returned one <a data-ref="xearlyreport">14 March post</a> about the search area. This thin coverage cannot establish when people first reported seeing an aircraft.</p>
+<div class="scroll"><table class="query"><thead><tr><th>Query</th><th>Pages</th><th>Rows</th><th>Stop</th></tr></thead><tbody>__XQUERIES__</tbody></table></div>
+<p>I used Parallel web search and extraction for source discovery and eleven Parallel Task API investigations for hard-to-locate records. The subjects were sonar archives, satellite acquisitions, local reports, acoustic records, provenance of the eastern swath, earlier surveys of the Suvadiva Channel, merchant ship positions, known wrecks for comparison, the original Australian hydrophone records and field records for Blenheim and Colvocoresses reefs. The findings above use the original records and new calculations. Search summaries are not independent corroboration.</p></details>
+<p class="small mt">The offline edition has all its maps, figures, image layers and controls embedded. Source links need an internet connection. The separate data bundle includes searchable tables, measurements, GIS layers, checksums and analysis code. Geographic coordinates use WGS 84. Maps are for analysis only.</p>
+</div></section>
+</main><footer class="foot"><div class="wrap row between"><span>MH370 &nbsp; / &nbsp; Maldives and Chagos &nbsp; · &nbsp; 12 December 2026</span><a href="#places">Return to the map ↑</a></div></footer>
+<script id="pack" type="application/json">__DATA__</script><script>__SCRIPT__</script></body></html>

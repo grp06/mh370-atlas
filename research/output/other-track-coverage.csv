@@ -1,0 +1,21 @@
+collection,area,n,intersecting,nearest_or_first,gap_km_at_degree_nearest,source
+GMRT cgrids,cross,125,0,Sumatra (HI1123),2071.1,https://www.gmrt.org/shapefiles/gmrt_cgrids.zip
+GMRT cgrids,arrow,125,0,Sumatra (HI1123),1972.87,https://www.gmrt.org/shapefiles/gmrt_cgrids.zip
+GMRT cgrids,bracket,125,0,Sumatra (HI1123),1917.8,https://www.gmrt.org/shapefiles/gmrt_cgrids.zip
+GMRT cgrids,trough,125,0,Sumatra (HI1123),2113.24,https://www.gmrt.org/shapefiles/gmrt_cgrids.zip
+GMRT cgrids,corridor,125,0,Sumatra (HI1123),1753.74,https://www.gmrt.org/shapefiles/gmrt_cgrids.zip
+GMRT cruise_tracks,cross,1686,1,PD20T201,0.0,https://www.gmrt.org/shapefiles/gmrt_cruise_tracks.zip
+GMRT cruise_tracks,arrow,1686,0,PD20T201,22.63,https://www.gmrt.org/shapefiles/gmrt_cruise_tracks.zip
+GMRT cruise_tracks,bracket,1686,0,PD20T201,126.41,https://www.gmrt.org/shapefiles/gmrt_cruise_tracks.zip
+GMRT cruise_tracks,trough,1686,0,SO270,188.13,https://www.gmrt.org/shapefiles/gmrt_cruise_tracks.zip
+GMRT cruise_tracks,corridor,1686,1,PD20T201,0.0,https://www.gmrt.org/shapefiles/gmrt_cruise_tracks.zip
+SO303,cross,714,0,0439_20240207_122326_SO30X.all,365.7,https://doi.pangaea.de/10.1594/PANGAEA.969313?format=textfile
+SO303,arrow,714,0,0457_20240210_005958_SO30X.all,322.38,https://doi.pangaea.de/10.1594/PANGAEA.969313?format=textfile
+SO303,bracket,714,0,0457_20240210_005958_SO30X.all,327.38,https://doi.pangaea.de/10.1594/PANGAEA.969313?format=textfile
+SO303,trough,714,0,0342_20240204_110333_SO30X.all,458.39,https://doi.pangaea.de/10.1594/PANGAEA.969313?format=textfile
+SO303,corridor,714,0,0457_20240210_005958_SO30X.all,80.48,https://doi.pangaea.de/10.1594/PANGAEA.969313?format=textfile
+SO236,cross,704,0,0635_20140825_131942_Sonne.all,191.64,https://doi.pangaea.de/10.1594/PANGAEA.942464?format=textfile
+SO236,arrow,704,0,0634_20140825_124942_Sonne.all,206.89,https://doi.pangaea.de/10.1594/PANGAEA.942464?format=textfile
+SO236,bracket,704,0,0634_20140825_124942_Sonne.all,300.84,https://doi.pangaea.de/10.1594/PANGAEA.942464?format=textfile
+SO236,trough,704,0,0634_20140825_124942_Sonne.all,677.31,https://doi.pangaea.de/10.1594/PANGAEA.942464?format=textfile
+SO236,corridor,704,0,0634_20140825_124942_Sonne.all,13.34,https://doi.pangaea.de/10.1594/PANGAEA.942464?format=textfile

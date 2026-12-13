@@ -1,0 +1,1173 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W01",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.186641,
+          0.939045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W02",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.399447,
+          0.991607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W03",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.143582,
+          1.711596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W04",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.435601,
+          1.005582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W05",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.791688,
+          1.137001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W06",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.026175,
+          1.21179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W07",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.65095,
+          1.094609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W08",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.696734,
+          1.38759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W09",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.299115,
+          1.535841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W10",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.846641,
+          1.152502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W11",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.451316,
+          1.023426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W12",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.426716,
+          1.005445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W13",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.713336,
+          1.111929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W14",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.522646,
+          1.049181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W15",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.641363,
+          1.089055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W16",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.642078,
+          1.092113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W17",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.639757,
+          1.075793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W18",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.327699,
+          0.983453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W19",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.438281,
+          1.339072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W20",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.312102,
+          1.537939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W21",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.316462,
+          1.530533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W22",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.992547,
+          1.678269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W23",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.684137,
+          1.100573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W24",
+        "screen": "sonar-visual-review",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.244112,
+          0.953207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W25",
+        "screen": "sonar-visual-review",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.175946,
+          1.955064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W26",
+        "screen": "sonar-visual-review",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.187364,
+          0.936667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W27",
+        "screen": "sonar-visual-review",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.748888,
+          1.418519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W28",
+        "screen": "sonar-visual-review",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.761015,
+          1.123537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W29",
+        "screen": "sonar-visual-review",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.345996,
+          1.523767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "W30",
+        "screen": "sonar-visual-review",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.653035,
+          1.086976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U01",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22757221565647,
+          1.2659833255145119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U02",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.23280107675122,
+          1.275451775945018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U03",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22571297282421,
+          1.2765394190190273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U04",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22509780474616,
+          1.2763850654590874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U05",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.24167143688145,
+          1.280546595524158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U06",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30334869367253,
+          1.294732500120305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U07",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.31596668259708,
+          1.2999967583735306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U08",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.29266599927941,
+          1.2947679340658989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U09",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30731708956178,
+          1.296452826666217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U10",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30857041013172,
+          1.2988975152082785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U11",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.31817037407406,
+          1.3005050035626056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U12",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30760554401344,
+          1.3004837858604923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U13",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2862727195362,
+          1.2947545270425895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U14",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30394016590321,
+          1.2979944110691164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U15",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3138488002086,
+          1.2974451623658256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U16",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.28781631672197,
+          1.293080261568505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U17",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3123552859908,
+          1.2999882474236693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U18",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30839753083725,
+          1.2952278881694557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U19",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.28829816748436,
+          1.2928439053042686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U20",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3125882242198,
+          1.2961876518012425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U21",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30758533215153,
+          1.298486193898677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U22",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30466317204154,
+          1.298359549945221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U23",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.31842798145115,
+          1.299656400301528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U24",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.28614712063028,
+          1.2974881035784946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U25",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2841438021093,
+          1.292586985963351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U26",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.32764863063417,
+          1.3033299359601624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U27",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30461967822265,
+          1.2959303266577173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U28",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30580953769518,
+          1.2986980176516096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U29",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.28326401170773,
+          1.29413458784812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U30",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30581578822834,
+          1.298234355315043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U31",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30493057278727,
+          1.2993514281981295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U32",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.31797964942788,
+          1.2984963109634837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U33",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30758839532395,
+          1.29769720883809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U34",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3142231660711,
+          1.2985804376789125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U35",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.31483778948987,
+          1.2977747335534573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U36",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30526300875806,
+          1.296309857264621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U37",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.28642227356286,
+          1.2964000183219915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U38",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30457416533676,
+          1.2962823380841901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U39",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.30491640863725,
+          1.299302364292979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U40",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.29295923915845,
+          1.2941996099443298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U41",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3146248081494,
+          1.3005659397424552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U42",
+        "screen": "unbinned-groups",
+        "category": "depression control",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.31593699952317,
+          1.2990772987766475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "U43",
+        "screen": "unbinned-groups",
+        "category": "raised",
+        "notice": "Single transit. Review location only. Origin unknown. No identification as wreckage."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.34469870719603,
+          1.3184537780987768
+        ]
+      }
+    }
+  ]
+}

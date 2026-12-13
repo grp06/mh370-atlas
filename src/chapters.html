@@ -1,0 +1,451 @@
+<section id="timing" class="chapter">
+  <div class="wrap split">
+    <article>
+      <div class="eyebrow"><span>01</span>Signal timing</div>
+      <h2>How far away was the aircraft?</h2>
+      <p>
+        At 00:19 UTC on 8 March 2014, the aircraft’s satellite terminal tried to reconnect. The signal’s
+        travel time tells us its distance from the satellite. On Earth, the possible positions form a
+        ring.
+      </p>
+      <p>
+        We traced the ring in both hemispheres at 10 km altitude. The closest point in the mapped Chagos
+        Trough is <strong>3,391 km from that ring.</strong> The earlier mark in the Maldives is even
+        farther away.
+      </p>
+      <details>
+        <summary>How sensitive is that distance?</summary>
+        <p>
+          We assumed the recorded transmissions came from MH370 and used the published satellite
+          positions and timing corrections. We imposed no heading. Even at sea level, shortening the
+          final signal range by 50 km still leaves the wider corridor over 3,100 km away.
+        </p>
+        <p>
+          For the reported 06:30 local sighting at Kudahuvadhoo, even the earlier ring requires an
+          average of about 2,952 km/h to reach the island in time.
+        </p>
+      </details>
+      <div class="ref">
+        <a href="/notebook/#timing">Rebuild the timing test</a><a data-source="logs">Signal log</a
+        ><a data-source="inmar">Equations</a>
+      </div>
+    </article>
+    <figure class="lab" id="rangelab">
+      <div class="toolbar">
+        <select id="place" aria-label="Proposed location">
+          <option value="trough">Chagos Trough</option>
+          <option value="sonar">Earlier X</option>
+          <option value="witness">Witness island</option>
+        </select>
+        <div class="switch" id="ringChoice" aria-label="Transmission, UTC" role="group">
+          <button data-key="regular" aria-pressed="false">00:11</button
+          ><button data-key="logon" aria-pressed="true">00:19</button>
+        </div>
+      </div>
+      <div class="mapstage">
+        <canvas
+          id="rangeMap"
+          aria-label="Indian Ocean map with shortest surface distance to the selected timing ring"
+        ></canvas>
+        <div class="locator">
+          <div class="micro">Distance to ring</div>
+          <output id="km">3,391 km</output>
+        </div>
+      </div>
+      <div class="key">
+        <span><i class="dot"></i><span id="first">Trough boundary</span></span
+        ><span><i class="goldline"></i><span id="ringTime">00:19 UTC ring</span></span>
+      </div>
+      <figcaption id="rangeExplain">
+        The rectangle follows the Marine Regions gazetteer. The dashed line is the shortest surface path
+        from its southeast corner to the ring.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<section id="sonar" class="chapter">
+  <div class="wrap">
+    <div class="eyebrow"><span>02</span>Sonar</div>
+    <div class="widehead">
+      <h2>What did the ship pick up?</h2>
+      <p>
+        We checked 17,188,781 accepted depth measurements from 63 files recorded by
+        <em>Pressure Drop</em>. <strong>None fell inside the trough.</strong> One pass on 5 April 2020
+        crossed the channel between Laamu and Huvadhu, near an earlier X on a shared map.
+      </p>
+    </div>
+    <figure class="lab sonarLab">
+      <div class="toolbar">
+        <div class="switch" id="sites" role="group" aria-label="Sonar site">
+          <button data-key="U01" aria-pressed="true">U01</button
+          ><button data-key="U02" aria-pressed="false">U02</button>
+        </div>
+        <span id="coords" class="mono"></span>
+        <select id="channel" aria-label="Color soundings by">
+          <option value="rise">Relative height</option>
+          <option value="echo">Echo strength</option>
+          <option value="ping">Acquisition time</option>
+        </select>
+      </div>
+      <div class="seafloor">
+        <div class="cloud">
+          <canvas
+            id="points"
+            tabindex="0"
+            aria-label="3D depth returns. Drag or use arrows to orbit, plus and minus to zoom. Select a point for details."
+          ></canvas>
+          <div class="plotkey">
+            <span id="colorScale"></span>
+            <div class="colorbar"></div>
+          </div>
+          <div class="readpoint" id="readpoint"></div>
+          <div class="mapButtons">
+            <span class="hint"><i data-lucide="move"></i>Drag to orbit</span
+            ><button id="out3" aria-label="Zoom out of sonar"><i data-lucide="minus"></i></button
+            ><button id="in3" aria-label="Zoom into sonar"><i data-lucide="plus"></i></button
+            ><button id="reset3" aria-label="Reset sonar"><i data-lucide="rotate-ccw"></i></button>
+          </div>
+        </div>
+        <div class="metrics">
+          <span class="micro"><i class="ringmark"></i>32 m radius</span>
+          <div id="values" aria-live="polite"></div>
+          <div class="factor">
+            <label for="stretch">Vertical scale <output id="ratio">3×</output></label
+            ><input type="range" min="1" max="8" value="3" id="stretch" />
+          </div>
+        </div>
+      </div>
+      <div class="scrub replay">
+        <button class="iconbtn" id="replay" aria-label="Replay sonar pass">
+          <i data-lucide="play"></i></button
+        ><span>Survey replay</span
+        ><input
+          type="range"
+          min="0"
+          max="1000"
+          step="1"
+          value="1000"
+          aria-label="Progress through sonar pass"
+          id="sweep"
+        /><output id="acquired" class="mono"></output>
+      </div>
+      <figcaption id="cloudNote">
+        Each dot represents one accepted sounding. Statistics cover the full pass. The ring marks the
+        central sample. Height is relative to a fitted plane, with 50 m grid spacing. Select a point to
+        read its depth and recorded amplitude.
+      </figcaption>
+    </figure>
+    <div class="below">
+      <div>
+        <h3>A rise we couldn’t identify</h3>
+        <p>
+          U01 lies 3.6 km from the earlier X. Its 43 central readings span just 14 seconds on a single
+          pass. The echo was 17 dB stronger than the reference at comparable beam angles. U02 rises
+          higher but blends into a larger slope.
+        </p>
+      </div>
+      <div>
+        <h3>Why the shape is uncertain</h3>
+        <p>
+          At U01 the median reported horizontal uncertainty was 45.5 m. A nominal beam could cover
+          roughly 41 × 104 m. Another 179 nearby readings were rejected within 125 m. The measurements
+          cannot resolve an aircraft outline.
+        </p>
+      </div>
+    </div>
+    <div class="ref">
+      <a href="/notebook/#sonar">Inspect all six sonar grids</a
+      ><button data-plate="ping-U01">U01 ping profiles</button
+      ><button data-plate="swath">Survey coverage</button><a data-source="file">Original segment</a>
+    </div>
+  </div>
+</section>
+<section id="imagery" class="chapter">
+  <div class="wrap split">
+    <article>
+      <div class="eyebrow"><span>03</span>Imagery</div>
+      <h2>What makes a bright spot?</h2>
+      <p>
+        We checked <strong>499 Landsat cutouts</strong> for surface debris. Some overlap. Each pixel
+        covers 15 × 15 m, enough to see a bright patch. A cloud, a breaking wave or a boat can produce
+        one too.
+      </p>
+      <p>
+        On 22 March, 19 of 62 bright spots near Colvocoresses Reef had a dark patch within 10° of the
+        expected shadow direction. A February scene, taken before the flight, produced 134 bright spots.
+      </p>
+      <details>
+        <summary>Where were the blind spots?</summary>
+        <p>
+          Only about 8 km² inside the trough passed the edge-window filters on 22 March. We found no
+          scene over the fixed boxes in the 8–14 March Landsat 8 search. Four SPOT 5 records from 12
+          March intersected a modeled position, but we could only inspect their metadata.
+        </p>
+        <p>
+          These images show the surface and weather. They cannot reveal wreckage two kilometres
+          underwater.
+        </p>
+      </details>
+      <div class="ref">
+        <a href="/notebook/#imagery">Browse daily NASA imagery</a
+        ><button data-plate="march12">12 March pass</button
+        ><a href="/notebook/#samples">Pixel methods</a>
+      </div>
+    </article>
+    <figure class="lab">
+      <div class="toolbar">
+        <select id="group" aria-label="Landsat sample set">
+          <option value="shadow">Shadow checks · 19</option>
+          <option value="colvo">Reef peaks · 62</option>
+          <option value="open">Open water · 118</option>
+          <option value="drift">Drift positions · 300</option>
+        </select>
+        <div class="stepper">
+          <button id="prev" aria-label="Previous cutout"><i data-lucide="chevron-left"></i></button
+          ><output id="frameNo">2 / 19</output
+          ><button id="next" aria-label="Next cutout"><i data-lucide="chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="film">
+        <div class="filmstrip">
+          <canvas
+            id="chip"
+            tabindex="0"
+            aria-label="Landsat 8 band 8. Move the pointer or use arrows to read raw pixels."
+          ></canvas>
+        </div>
+        <div class="chipmeta">
+          <div>
+            <span class="micro">Landsat 8 · B8</span>
+            <h3 id="date"></h3>
+            <div class="mono" id="location"></div>
+          </div>
+          <p id="aboutchip"></p>
+          <label id="guideLabel"><input type="checkbox" checked id="guides" /> Show guides</label
+          ><a id="raw" class="more" target="_blank" rel="noopener"
+            >USGS image file <i data-lucide="arrow-up-right"></i
+          ></a>
+        </div>
+      </div>
+      <div class="scrub">
+        <label class="sr" for="frame">Cutout number</label
+        ><input id="frame" type="range" min="1" max="19" value="2" /><output
+          class="mono"
+          id="counts"
+        ></output>
+      </div>
+      <figcaption>
+        Contrast is stretched separately for each cutout. Inspect a pixel for its original digital
+        number. The gold line points away from the sun. A blue ring marks the measured dark patch.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<section id="sound" class="chapter">
+  <div class="wrap split">
+    <article>
+      <div class="eyebrow"><span>04</span>Acoustics</div>
+      <h2>Which recorder heard it first?</h2>
+      <p>
+        We decoded the underwater recordings from two Australian sites. In the 5–20 Hz band, the
+        strongest five-second interval at Scott Reef peaked <strong>53.6 seconds before</strong> the peak
+        at Perth Canyon.
+      </p>
+      <p>
+        For a proposed source in the trough called C1, sound traveling at 1,486 m/s along both direct
+        paths would reach Scott Reef <strong>18.3 seconds later.</strong>
+      </p>
+      <details>
+        <summary>Could the order change?</summary>
+        <p>
+          Yes. Different average speeds along the two paths can reverse it. Changing the frequency band
+          also shifts the strongest Scott Reef peak. We can’t establish that the recorders heard the same
+          pulse or tie the sound to an aircraft.
+        </p>
+      </details>
+      <div class="ref">
+        <a href="/notebook/#listen">Inspect the acoustic tests</a
+        ><button data-plate="imos">Spectrograms</button><a data-source="imos">IMOS archive</a>
+      </div>
+    </article>
+    <figure class="lab sounds">
+      <div class="toolbar">
+        <span class="micro">08 Mar 2014 · UTC</span
+        ><span class="mono"><i data-lucide="volume-2"></i> 30× speed</span>
+      </div>
+      <div id="waves"></div>
+      <div class="soundread">
+        <span><i class="goldline"></i>Peak interval</span
+        ><output id="clock" class="mono">01:30:00 UTC</output>
+      </div>
+      <figcaption>
+        Start with the volume low. Each clip compresses 4½ minutes into 9 seconds. We filtered and
+        normalized each recording separately, so their loudness cannot be compared. Audio courtesy of
+        IMOS.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<section id="drift" class="chapter">
+  <div class="wrap split">
+    <article>
+      <div class="eyebrow"><span>05</span>Drift</div>
+      <h2>Where could debris have gone?</h2>
+      <p>
+        We released virtual floats from four proposed areas, then varied the current model and the effect
+        of wind. We checked each current model against two real NOAA buoys from March 2014.
+      </p>
+      <p>
+        After 14 days, GLORYS missed the northern buoy by <strong>101 km.</strong> GlobCurrent missed it
+        by <strong>647 km.</strong> Even when both models start in the same place, they can point to very
+        different coastlines.
+      </p>
+      <details>
+        <summary>Which shoreline was worth checking?</summary>
+        <p>
+          For the arrow on the later map, 199 of 484 paired scenarios first approached within 10 km of
+          islands near Huvadhu in both models. That gives a reason to look at records from 9–11 March. It
+          doesn’t tell us debris was present or washed ashore.
+        </p>
+        <p>
+          Each region has 121 starting points and four wind settings. The turned setting adds 1.2% of
+          wind speed plus 0.1 m/s, rotated 20° left of downwind. The buoy comparisons use currents alone.
+        </p>
+      </details>
+      <div class="ref">
+        <a href="/notebook/#drift">Review drift and shoreline tests</a
+        ><a data-source="buoy">NOAA tracks</a><button data-plate="ship">Ship reports</button>
+      </div>
+    </article>
+    <figure class="lab">
+      <div class="toolbar">
+        <div class="switch" id="models" role="group" aria-label="Current model">
+          <button data-key="0" aria-pressed="true">GLORYS</button
+          ><button data-key="1" aria-pressed="false">GlobCurrent</button>
+        </div>
+        <select id="wind" aria-label="Wind contribution">
+          <option value="0">Currents only</option>
+          <option value="1">+ 1.2% wind</option>
+          <option value="2">+ Turned wind</option>
+          <option value="3">+ 3% wind</option>
+        </select>
+      </div>
+      <canvas
+        id="ocean"
+        aria-label="Simulated paths in the Indian Ocean compared with observed buoy tracks"
+      ></canvas>
+      <div class="scrub">
+        <button class="iconbtn" id="animate" aria-label="Play drift"><i data-lucide="play"></i></button
+        ><input
+          type="range"
+          id="day"
+          min="0"
+          max="14"
+          value="14"
+          aria-label="Day since 8 March"
+        /><output id="stamp" class="mono">22 Mar 2014</output>
+      </div>
+      <div class="key driftkey">
+        <span><i class="dot"></i>Buoys</span><span><i class="dash"></i>Buoy model</span
+        ><span><i class="dot" style="color: #ffbd66"></i>Early X</span
+        ><span><i class="dot" style="color: #62e5ea"></i>Arrow</span
+        ><span><i class="dot" style="color: #bb9bf7"></i>Bracket</span
+        ><span><i class="dot" style="color: #9ce893"></i>Trough</span>
+      </div>
+      <figcaption>
+        <span id="errors"></span> Colored paths are hypothetical. Tracks stop at masked cells or model
+        limits.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<section id="methods" class="chapter">
+  <div class="wrap">
+    <div class="eyebrow"><span class="rule"></span>Methods &amp; limits</div>
+    <div class="widehead">
+      <h2>What would change the result?</h2>
+      <p>
+        <strong>We found no identifiable wreckage.</strong> The timing strongly disfavors this region.
+        Our sonar coverage leaves most of the seafloor unexamined, and an unidentified return alone tells
+        us nothing about the aircraft.
+      </p>
+    </div>
+    <div class="methodgrid">
+      <div>
+        <h3>Separate the locations</h3>
+        <p>
+          We aligned two public map screenshots to known islands. Their X, arrow and bracket are distinct
+          from the gazetteer’s Chagos Trough. The closest accepted sounding to the X is 514 m away.
+        </p>
+        <a href="/notebook/#places">Compare the four areas</a>
+      </div>
+      <div>
+        <h3>Revisit the sonar</h3>
+        <p>
+          We found no public identification of U01. That cannot establish priority. An independent
+          crossing or the native EM 124 files from 05:33–05:37 UTC on 5 April 2020 could help separate
+          terrain from processing effects.
+        </p>
+        <a href="https://github.com/grp06/mh370-atlas/blob/main/docs/prior-work.md"
+          >Check the prior work</a
+        >
+      </div>
+      <div>
+        <h3>Check the assumptions</h3>
+        <p>
+          A different aircraft location needs an explanation for the recorded signal times. You can
+          reproduce the distance, decode the survey segment and compare the underwater recordings
+          offline.
+        </p>
+        <a href="https://github.com/grp06/mh370-atlas#reproduce-the-checks">Run the checks</a>
+      </div>
+    </div>
+    <div class="resources">
+      <a href="/notebook/"
+        ><i data-lucide="arrow-up-right"></i>Full field notebook<small
+          >Maps, controls and observations</small
+        ></a
+      >
+      <a href="/pdf/mh370-search.pdf"
+        ><i data-lucide="file-text"></i>Illustrated report<small>12 pages · PDF</small></a
+      >
+      <a href="https://github.com/grp06/mh370-atlas/releases/download/v1.0.0/mh370-data.zip"
+        ><i data-lucide="download"></i>Evidence archive<small>Offline verification · 107 MB</small></a
+      >
+      <a href="https://github.com/grp06/mh370-atlas/releases/download/v1.0.0/mh370-atlas.html" download
+        ><i data-lucide="download"></i>Offline notebook<small>Self-contained HTML · 44 MB</small></a
+      >
+    </div>
+    <p class="credit">
+      The globe and map backdrops use GEBCO relief and NASA’s 2016 Black Marble lights for orientation.
+      The 2014 observations have their own acquisition dates.
+      <a href="https://github.com/grp06/mh370-atlas/blob/main/CREDITS.md">Credits and reuse</a>
+    </p>
+  </div>
+</section>
+<section id="sources" class="chapter">
+  <div class="wrap">
+    <div class="eyebrow"><span class="rule"></span>Source index</div>
+    <div class="widehead">
+      <h2>Follow the evidence</h2>
+      <p>
+        We used public posts as leads and checked them against survey files, original images and
+        instrument logs. Search the annotated records to see what each source contributed.
+      </p>
+    </div>
+    <div class="tools">
+      <label class="searchbox"
+        ><i data-lucide="search"></i
+        ><input
+          type="search"
+          id="search"
+          placeholder="Search 100 sources"
+          aria-label="Search sources" /></label
+      ><select id="category" aria-label="Filter sources by category">
+        <option value="">All categories</option></select
+      ><output id="summary" aria-live="polite"></output>
+    </div>
+    <div id="results"></div>
+    <button id="more">Show more sources <i data-lucide="arrow-down"></i></button>
+  </div>
+</section>

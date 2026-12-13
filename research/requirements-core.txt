@@ -1,0 +1,5 @@
+numpy
+scipy
+pyproj
+shapely>=2.0
+rasterio

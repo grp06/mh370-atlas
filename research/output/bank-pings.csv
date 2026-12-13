@@ -1,0 +1,2 @@
+id,file,lon,lat,offset_km,core_returns,pings,timestamp_span_s,depth_m,local_rise_m,bg_scatter_m,relief_connected_span_m,reaches_window_edge,typical_horizontal_error_m,typical_vertical_error_m,pings_near_bg,delta_amplitude_db,beam_angle_min,beam_angle_max
+B01,0178,73.307365,1.296480,9.159629,82,8,2.945289,328.254517,1.602604,0.554379,37.015621,False,7.375000,0.590000,0,2.000000,-30.620001,-28.370001

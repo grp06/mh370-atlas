@@ -1,0 +1,377 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "cross",
+        "type": "screening envelope"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.75,
+              1.0
+            ],
+            [
+              73.75,
+              1.7
+            ],
+            [
+              72.65,
+              1.7
+            ],
+            [
+              72.65,
+              1.0
+            ],
+            [
+              73.75,
+              1.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "arrow",
+        "type": "screening envelope"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.7,
+              0.55
+            ],
+            [
+              74.7,
+              1.25
+            ],
+            [
+              74.0,
+              1.25
+            ],
+            [
+              74.0,
+              0.55
+            ],
+            [
+              74.7,
+              0.55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "bracket",
+        "type": "screening envelope"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.35,
+              -1.15
+            ],
+            [
+              75.35,
+              0.4
+            ],
+            [
+              74.5,
+              0.4
+            ],
+            [
+              74.5,
+              -1.15
+            ],
+            [
+              75.35,
+              -1.15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "trough",
+        "type": "gazetteer envelope"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5,
+              -9.0
+            ],
+            [
+              74.5,
+              -3.0
+            ],
+            [
+              73.0,
+              -3.0
+            ],
+            [
+              73.0,
+              -9.0
+            ],
+            [
+              74.5,
+              -9.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "corridor",
+        "type": "screening envelope"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.5,
+              -9.5
+            ],
+            [
+              76.5,
+              3.0
+            ],
+            [
+              72.0,
+              3.0
+            ],
+            [
+              72.0,
+              -9.5
+            ],
+            [
+              76.5,
+              -9.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "cross",
+        "type": "approximate mark"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22507878438742,
+          1.29818395987345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "arrow",
+        "type": "approximate mark"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.34408568256484,
+          0.895583622193174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "bracket_north",
+        "type": "approximate mark"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.05467575336121,
+          0.15748757334608876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "bracket_south",
+        "type": "approximate mark"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.82332084659029,
+          -0.8890820764814379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "bracket_mid",
+        "type": "approximate mark"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.93899829997575,
+          -0.3658125083325724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "trough_reference",
+        "type": "reference location"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.75410419,
+          -6.00067756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "witness",
+        "type": "reference location"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.89437,
+          2.67075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "airport",
+        "type": "reference location"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.14775,
+          2.20831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "bracket",
+        "type": "drawing"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.05467575336121,
+            0.15748757334608876
+          ],
+          [
+            74.82332084659029,
+            -0.8890820764814379
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Acoustic C1 (uncertain)",
+        "type": "supplemental"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.087,
+          -3.445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Baarah (object reported)",
+        "type": "supplemental"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21162,
+          6.81616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DGAR land station",
+        "type": "supplemental"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.4525,
+          -7.4121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "KAAM land station",
+        "type": "supplemental"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.99486,
+          0.49264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "HA08S2 hydrophone",
+        "type": "supplemental"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.493307,
+          -7.645545
+        ]
+      }
+    }
+  ]
+}

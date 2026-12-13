@@ -1,0 +1,11 @@
+.git
+.cache
+test-output
+node_modules
+dist
+.env*
+*.log
+tools
+docs
+research/scripts
+research/output

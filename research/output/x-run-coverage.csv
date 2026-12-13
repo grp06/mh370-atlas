@@ -1,0 +1,10 @@
+batch,queries,pages,rows,duplicate_within_batch,already_seen,new_posts
+chagos,1,1,6,0,0,6
+targets,4,8,88,8,4,76
+replies,4,4,17,0,4,13
+coast,3,3,25,1,5,19
+addu,2,2,12,0,1,11
+gaafu,1,1,1,0,1,0
+instruments,3,5,60,0,0,60
+early,3,3,0,0,0,0
+earlycheck,3,4,1,0,0,1

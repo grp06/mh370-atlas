@@ -1,0 +1,4 @@
+search,pages,results,stop,estimated_usd
+"(""73.2276"" OR ""73.22757"" OR ""73.228"" OR ""73.227"") (Maldives OR MH370 OR sonar OR ""1.266"")",1,0,api_exhausted,0.00015
+"(""PD20T201"" OR ""Pressure Drop"" OR ""EM124"") (MH370 OR ""MH 370"") (Maldives OR Chagos OR sonar OR multibeam)",2,11,api_exhausted,0.0018
+"(""Suvadiva Channel"" OR ""One and a Half Degree Channel"" OR ""Huvadhu Kandu"") (wreckage OR sonar OR MH370 OR bathymetry)",1,0,api_exhausted,0.00015

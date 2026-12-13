@@ -1,0 +1,45 @@
+region,threshold_km,features,first_group,n_releases,glorys_only,globcurrent_only,both_same_release,neither_this_group
+arrow,5,corals,Huvadhu,484,38,17,174,255
+bracket,5,corals,Addu,484,58,20,0,406
+bracket,5,corals,Fuvahmulah,484,47,19,0,418
+bracket,5,corals,Huvadhu,484,0,3,0,481
+cross,5,corals,Laamu,484,0,46,0,438
+trough,5,corals,Northern / central Chagos,484,14,19,5,446
+arrow,10,corals,Huvadhu,484,46,10,201,227
+arrow,10,corals,Laamu,484,0,6,0,478
+bracket,10,corals,Addu,484,82,19,0,383
+bracket,10,corals,Fuvahmulah,484,69,34,0,381
+bracket,10,corals,Huvadhu,484,4,3,0,477
+cross,10,corals,Laamu,484,0,55,0,429
+trough,10,corals,Northern / central Chagos,484,16,21,7,440
+arrow,25,corals,Fuvahmulah,484,0,1,0,483
+arrow,25,corals,Huvadhu,484,61,1,281,141
+arrow,25,corals,Laamu,484,0,41,0,443
+bracket,25,corals,Addu,484,85,18,0,381
+bracket,25,corals,Fuvahmulah,484,154,45,22,263
+bracket,25,corals,Huvadhu,484,52,0,8,424
+cross,25,corals,Huvadhu,484,9,0,7,468
+cross,25,corals,Laamu,484,0,47,23,414
+trough,25,corals,Northern / central Chagos,484,23,25,11,425
+arrow,5,islands,Huvadhu,484,38,20,163,263
+bracket,5,islands,Addu,484,56,22,0,406
+bracket,5,islands,Fuvahmulah,484,42,17,0,425
+bracket,5,islands,Huvadhu,484,0,2,0,482
+cross,5,islands,Laamu,484,0,46,0,438
+trough,5,islands,Northern / central Chagos,484,5,0,0,479
+arrow,10,islands,Huvadhu,484,41,9,199,235
+arrow,10,islands,Laamu,484,0,6,0,478
+bracket,10,islands,Addu,484,79,22,0,383
+bracket,10,islands,Fuvahmulah,484,65,27,0,392
+bracket,10,islands,Huvadhu,484,2,3,0,479
+cross,10,islands,Laamu,484,0,53,0,431
+trough,10,islands,Northern / central Chagos,484,6,0,0,478
+arrow,25,islands,Fuvahmulah,484,0,1,0,483
+arrow,25,islands,Huvadhu,484,65,2,270,147
+arrow,25,islands,Laamu,484,0,41,0,443
+bracket,25,islands,Addu,484,89,19,0,376
+bracket,25,islands,Fuvahmulah,484,151,48,17,268
+bracket,25,islands,Huvadhu,484,50,0,8,426
+cross,25,islands,Huvadhu,484,11,0,2,471
+cross,25,islands,Laamu,484,0,46,23,415
+trough,25,islands,Northern / central Chagos,484,12,5,0,467

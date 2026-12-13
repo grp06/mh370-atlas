@@ -1,0 +1,5 @@
+test,west,south,east,north,start_utc,end_utc,exact_count,pages_shown,scope,note,url
+first_17_days,71,-10,77,4,2014-03-08T00:00Z,2014-03-24T23:59Z,0,0,guest products unfiltered by collection,No results were found,https://eoweb.dlr.de/guestegp/main
+whole_year,71,-10,77,4,2014-01-01T00:00Z,2014-12-31T23:59Z,16,1,guest products unfiltered by collection,All 16 dates transcribed in dlr-2014-results.csv,https://eoweb.dlr.de/guestegp/main
+larger_area,68,-13,80,6,2014-03-07T00:00Z,2014-03-31T23:59Z,0,0,guest products unfiltered by collection,No results were found,https://eoweb.dlr.de/guestegp/main
+date_control,68,-48,115,10,2014-03-07T00:00Z,2014-03-31T23:59Z,,9,guest products unfiltered by collection,20 on first page including TDM-CoSSC-Experimental 2014-03-16T10:37:24.909Z and TSX-1.SAR.L1b-Spotlight 2014-03-31T11:00:36.314Z. No total inferred,https://eoweb.dlr.de/guestegp/main

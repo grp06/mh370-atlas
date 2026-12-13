@@ -1,0 +1,75 @@
+region,group,id,island_name,longitude,latitude,GLORYS,GlobCurrent,smaller_count,both
+arrow,Huvadhu,0,,73.41412,0.8498,19,25,19,44
+arrow,Huvadhu,330175,Villingili,73.43559,0.75603,18,38,18,56
+arrow,Huvadhu,59577,,73.34973,0.89655,26,16,16,42
+arrow,Huvadhu,59272,,73.43972,0.71394,13,16,13,29
+arrow,Huvadhu,0,,73.40105,0.86152,12,14,12,26
+arrow,Huvadhu,59152,,73.51294,0.58426,13,12,12,25
+arrow,Huvadhu,59249,Kuradu,73.44137,0.69079,11,12,11,23
+arrow,Huvadhu,330169,Kon Dey,73.54819,0.49997,16,9,9,25
+arrow,Huvadhu,0,Wegeli,73.52603,0.5627,8,8,8,16
+arrow,Huvadhu,0,,73.41503,0.82596,8,6,6,14
+arrow,Huvadhu,59161,,73.50057,0.59566,8,6,6,14
+arrow,Huvadhu,59171,Mamadu,73.48645,0.60411,7,5,5,12
+arrow,Huvadhu,58963,,73.57132,0.42162,5,5,5,10
+arrow,Huvadhu,59113,Kondai,73.5347,0.54238,17,4,4,21
+arrow,Huvadhu,58984,Mawaru,73.5689,0.44225,19,3,3,22
+arrow,Huvadhu,59011,,73.56389,0.46156,7,3,3,10
+arrow,Huvadhu,58942,,73.56979,0.40795,4,3,3,7
+arrow,Huvadhu,0,,73.41418,0.84413,2,8,2,10
+arrow,Huvadhu,58695,,73.53994,0.35157,4,2,2,6
+arrow,Huvadhu,59087,,73.53988,0.52167,3,2,2,5
+arrow,Huvadhu,59036,,73.55877,0.47699,4,1,1,5
+arrow,Huvadhu,59093,,73.53713,0.53043,3,1,1,4
+arrow,Huvadhu,0,,73.41423,0.82969,2,1,1,3
+arrow,Huvadhu,59330,,73.42908,0.76797,1,1,1,2
+arrow,Laamu,0,,73.31757,1.79041,0,5,0,5
+arrow,Huvadhu,0,,73.562,0.38923,3,0,0,3
+arrow,Huvadhu,58770,,73.55323,0.36869,0,3,0,3
+arrow,Huvadhu,0,,73.28131,0.90541,2,0,0,2
+arrow,Huvadhu,58568,,73.45706,0.28972,0,2,0,2
+arrow,Huvadhu,58972,,73.56949,0.43426,2,0,0,2
+arrow,Huvadhu,58859,,73.55692,0.3797,1,0,0,1
+arrow,Huvadhu,58946,,73.5679,0.41012,1,0,0,1
+arrow,Huvadhu,59187,,73.46179,0.62114,1,0,0,1
+arrow,Huvadhu,59206,Hura Mula,73.44647,0.6366,0,1,0,1
+arrow,Huvadhu,59229,,73.43843,0.6718,0,1,0,1
+arrow,Laamu,0,,73.31045,1.7928,0,1,0,1
+bracket,Fuvahmulah,330119,Fuvahmulah,73.42215,-0.29452,65,27,27,92
+bracket,Addu,330108,Hulhudhoo,73.23016,-0.5928,18,10,10,28
+bracket,Addu,57207,Milikadu,73.21698,-0.65856,8,6,6,14
+bracket,Addu,57280,Midu,73.22589,-0.62662,10,5,5,15
+bracket,Addu,57184,Wilingili,73.19381,-0.68073,3,1,1,4
+bracket,Huvadhu,58695,,73.53994,0.35157,2,1,1,3
+bracket,Addu,330094,Gan,73.15652,-0.69436,19,0,0,19
+bracket,Addu,330107,Hithadhoo,73.09355,-0.61569,9,0,0,9
+bracket,Addu,57325,Hikahera,73.20755,-0.57698,8,0,0,8
+bracket,Addu,57167,,73.18308,-0.69136,3,0,0,3
+bracket,Huvadhu,58568,,73.45706,0.28972,0,2,0,2
+bracket,Addu,57224,,73.22154,-0.64624,1,0,0,1
+cross,Laamu,60393,,73.38779,1.78522,0,5,0,5
+cross,Laamu,60395,,73.36762,1.78356,0,5,0,5
+cross,Laamu,0,,73.48699,1.81584,0,4,0,4
+cross,Laamu,60389,,73.35509,1.77975,0,4,0,4
+cross,Laamu,60391,,73.35507,1.78119,0,4,0,4
+cross,Laamu,60404,,73.38276,1.78627,0,4,0,4
+cross,Laamu,0,,73.34443,1.78209,0,3,0,3
+cross,Laamu,60420,,73.45181,1.82157,0,3,0,3
+cross,Laamu,330217,Fonadhoo,73.50354,1.83553,0,3,0,3
+cross,Laamu,0,,73.31045,1.7928,0,2,0,2
+cross,Laamu,0,,73.47566,1.81409,0,2,0,2
+cross,Laamu,0,,73.48385,1.81499,0,2,0,2
+cross,Laamu,0,,73.51574,1.84479,0,2,0,2
+cross,Laamu,0,,73.5211,1.84937,0,2,0,2
+cross,Laamu,0,,73.30367,1.79409,0,1,0,1
+cross,Laamu,0,,73.30476,1.7937,0,1,0,1
+cross,Laamu,0,,73.32036,1.78744,0,1,0,1
+cross,Laamu,0,,73.47182,1.81466,0,1,0,1
+cross,Laamu,0,,73.4739,1.81439,0,1,0,1
+cross,Laamu,60394,,73.32613,1.78681,0,1,0,1
+cross,Laamu,60410,,73.29375,1.80144,0,1,0,1
+cross,Laamu,330219,Gan,73.5401,1.90756,0,1,0,1
+trough,Northern / central Chagos,51940,Île Yeye,71.96217,-5.24417,2,0,0,2
+trough,Northern / central Chagos,51942,Moresby Island,71.82652,-5.23722,2,0,0,2
+trough,Northern / central Chagos,51899,Île de la Passe,72.25313,-5.30179,1,0,0,1
+trough,Northern / central Chagos,51929,Grande Île Mapou,71.75135,-5.26476,1,0,0,1

@@ -1,0 +1,26 @@
+<div class="ruler"></div>
+<h3>Which bright spots cast shadows?</h3>
+<p>Two current models placed 238 hypothetical paths inside six Landsat scenes. Because scenes overlap, that gave 300 image cutouts. I checked all 300. Sixteen contained a total of 18 bright peaks in the central 765 m square. Some peaks appear in adjacent scenes from the same pass.</p>
+<p>At one point west of the trough, a dark patch lay <strong>424 m</strong> from a bright one, just <strong>0.6°</strong> from the expected shadow direction. That is consistent with a small cloud. Even the sharpest bright spots show no recognizable aircraft structure.</p>
+<div class="samples" id="samples">
+<div class="sampleImage">
+<div class="pixelWrap"><canvas id="cutout" width="603" height="603" tabindex="0" role="img" aria-label="Landsat image cutout. Move the pointer or use the arrow keys to read raw pixel values."></canvas></div>
+<div class="sampleFooter"><span id="cutSize">15 m pixels</span><span id="sampleDN">Reading pixels</span></div>
+</div>
+<div class="samplePanel">
+<div class="field"><label for="cutGroup" class="mini">Landsat 8 · Band 8</label>
+<select id="cutGroup"><option value="shadow">Shadow checks · 19</option><option value="drift">Modeled drift positions · 300</option><option value="open">Open-water review · 118</option><option value="colvo">Colvocoresses Reef · 62</option></select></div>
+<div class="sampleNav"><button id="cutPrev" aria-label="Previous cutout">Previous</button><output for="cutIndex" id="cutCount"></output><button id="cutNext" aria-label="Next cutout">Next</button></div>
+<input type="range" id="cutIndex" min="0" max="18" value="1" step="1" aria-label="Select a cutout">
+<div class="mini cutDate" id="cutDate"></div>
+<h4 id="cutName"></h4>
+<p id="cutRead"></p>
+<div class="cutChecks"><label><input id="cutGuide" type="checkbox" checked> Guides</label><label><input id="cutScale" type="checkbox" checked> Local contrast</label></div>
+<p class="cutInfo" id="cutNote"></p>
+<a class="cutLink" id="cutSource" rel="noopener noreferrer" target="_blank">Original USGS band file ↗</a></div></div>
+<details><summary>What does this test measure?</summary>
+<p>I matched positions at the scene centre times on 13 and 22 March. The daily model positions are interpolated. The six scenes contain only a small subset of all the simulated paths. A position in an image gives no evidence that an object was present. Only 81 cutouts had at least 85% of their quality pixels at the low-cloud code used here. Even those can contain small clouds.</p>
+<p>For each bright peak, I used a wider view and looked in all directions for the darkest patch roughly 165–900 m away after light smoothing. In five of the 18 cases that direction was within 10° of the direction opposite the sun. Changing the outer radius to 660 or 1,200 m changed the count to seven or two. Two examples, including sample 58, stayed within 10° for every radius and smoothing setting. A dark patch can coincide by chance, and many clouds have indistinct shadows.</p>
+<p>I also searched small pieces of the arrow and the trough at the edge of the 22 March scenes. Just 35,448 pixels inside the trough passed the ocean-background filter, about 8 km² at nominal pixel size. None passed the brightness and shape checks. The arrow yielded one further spot, shown as the last shadow check. The bracket had no coverage in the queried Landsat scenes through 22 March.</p>
+<p>The images retain their original 16-bit digital numbers (DN). Turn off local contrast for the same 5,500–18,000 display range in every view. White or black clipping on that scale can obscure detail. The highlighted point is a search location. The numbers above the slider start at one. The data file identifiers start at zero.</p>
+<div class="cites">__REF:widecatalog,edge,landsat__</div></details>
