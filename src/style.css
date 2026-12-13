@@ -939,7 +939,7 @@ input[type='range'] {
 }
 .plotkey {
   top: 20px;
-  white-space: pre;
+  white-space: normal;
 }
 .readpoint {
   bottom: 20px;
@@ -1262,7 +1262,7 @@ dialog::backdrop {
   background: #030811e3;
   backdrop-filter: blur(6px);
 }
-dialog button {
+#zoom button {
   width: 38px;
   height: 38px;
   position: sticky;
@@ -2007,5 +2007,66 @@ dialog p {
   .readpoint {
     font-size: 9px;
     padding: 4px 6px;
+  }
+}
+
+#colorScale {
+  white-space: pre;
+}
+#expand3 {
+  position: absolute;
+  right: 22px;
+  top: 20px;
+  z-index: 2;
+}
+.flags {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  margin-top: 10px;
+  pointer-events: auto;
+  min-height: 23px;
+}
+.flags input {
+  margin: 0;
+  accent-color: #ff85a8;
+}
+#excludedNo {
+  color: #ff90b1;
+}
+dialog.enlarged {
+  width: 96vw;
+  height: 94dvh;
+  max-width: 96vw;
+  max-height: none;
+  overflow: hidden;
+}
+.enlarged .cloud {
+  height: 100%;
+  width: 100%;
+}
+.enlarged #points {
+  touch-action: none;
+}
+body:has(.enlarged[open]) {
+  overflow: hidden;
+}
+@media (max-width: 560px) {
+  #expand3 {
+    top: 12px;
+    right: 12px;
+  }
+  .plotkey {
+    padding: 5px 8px;
+    font-size: 10px;
+  }
+  .flags {
+    margin-top: 6px;
+  }
+}
+@media (max-width: 354px) {
+  .headerInner .brand span {
+    display: none;
   }
 }

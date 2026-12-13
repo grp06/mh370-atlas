@@ -45,8 +45,9 @@ export async function sonar(icons) {
     alpha: true,
     powerPreference: 'low-power',
   })
-  const [stats, ...datasets] = await Promise.all([
+  const [stats, excluded, ...datasets] = await Promise.all([
     json('sites'),
+    json('excluded'),
     ...['U01', 'U02'].map(
       async (id) => new Float32Array(await (await request('/data/' + id + '.bin')).arrayBuffer())
     ),
@@ -58,6 +59,58 @@ export async function sonar(icons) {
   scene.add(grid)
   const points = new T.Points(new T.BufferGeometry(), material())
   scene.add(points)
+  // Rejected records use a separate geometry. They can never enter the picking or statistics code.
+  const rejected = new T.Points(
+    new T.BufferGeometry(),
+    new T.ShaderMaterial({
+      transparent: true,
+      depthWrite: false,
+      uniforms: { size: { value: 6 } },
+      vertexShader: `uniform float size;
+    void main(){
+      vec4 p=modelViewMatrix*vec4(position,1.);
+      gl_Position=projectionMatrix*p;
+      gl_PointSize=clamp(740./-p.z,.75,2.)*size;
+    }`,
+      fragmentShader: `void main(){
+      vec2 d=abs(gl_PointCoord-.5);
+      if(abs(d.x-d.y)>.125) discard;
+      gl_FragColor=vec4(1.,.41,.59,.91);
+    }`,
+    })
+  )
+  scene.add(rejected)
+  const flags = $('rejected')
+  const cloud = canvas.parentElement,
+    expand = $('expand3')
+  const enlarged = document.createElement('dialog')
+  enlarged.className = 'enlarged'
+  enlarged.setAttribute('aria-label', 'Expanded sonar viewer')
+  document.body.append(enlarged)
+  const parent = cloud.parentElement
+  function fit(expanded) {
+    expand.title = expanded ? 'Close expanded view' : 'Expand 3D view'
+    expand.setAttribute('aria-label', expand.title)
+    expand.innerHTML = expanded ? '<i data-lucide="x"></i>' : '<i data-lucide="maximize-2"></i>'
+    icons()
+    resize()
+  }
+  expand.onclick = () => {
+    if (enlarged.open) {
+      enlarged.close()
+      return
+    }
+    parent.style.minHeight = parent.offsetHeight + 'px'
+    enlarged.append(cloud)
+    enlarged.showModal()
+    fit(true)
+  }
+  enlarged.onclose = () => {
+    parent.prepend(cloud)
+    parent.style.minHeight = ''
+    fit(false)
+    expand.focus({ preventScroll: true })
+  }
   // The gold circle is a 32 m horizontal measurement aperture at the reference plane.
   const loop = new T.LineLoop(
     new T.BufferGeometry().setFromPoints(
@@ -109,6 +162,7 @@ export async function sonar(icons) {
     camera.updateProjectionMatrix()
     base = clamp(995 / camera.aspect, 712, 1320)
     const ratio = Math.min(devicePixelRatio, 2)
+    rejected.material.uniforms.size.value = ratio * clamp(w / 116, 5.5, 9)
     renderer.setPixelRatio(ratio)
     renderer.setSize(w, h, false)
     points.material.uniforms.size.value = ratio * clamp(w / 116, 4.4, 9.5)
@@ -119,6 +173,10 @@ export async function sonar(icons) {
     const z = +stretch.value
     $('ratio').textContent = z + '×'
     for (let i = 0; i < num; i++) a.setXYZ(i, arr[i * N], arr[i * N + 3] * z, -arr[i * N + 1])
+    const coords = rejected.geometry.attributes.position
+    excluded[site].forEach(([x, y, rise], i) => coords.setXYZ(i, x, rise * z, -y))
+    coords.needsUpdate = true
+    rejected.geometry.computeBoundingSphere()
     a.needsUpdate = true
     points.geometry.computeBoundingSphere()
     if (sel >= 0) pick.position.fromBufferAttribute(a, sel)
@@ -173,6 +231,14 @@ export async function sonar(icons) {
     let count = 0
     while (count < num && arr[count * N + 10] <= t + 0.0001) count++
     points.geometry.setDrawRange(0, count)
+    rejected.visible = flags.checked
+    $('excludedNo').hidden = !flags.checked
+    if (flags.checked) {
+      let gone = 0
+      while (gone < excluded[site].length && excluded[site][gone][3] <= t + 0.001) gone++
+      rejected.geometry.setDrawRange(0, gone)
+      $('excludedNo').textContent = '× ' + gone + ' rejected'
+    }
     if (sel >= count) inspect(-1)
     $('acquired').textContent = clock(t) + ' UTC'
     if (sel < 0)
@@ -205,6 +271,12 @@ export async function sonar(icons) {
     ]
       .map(([n, s]) => '<div><b>' + n + '</b><span>' + s + '</span></div>')
       .join('')
+    rejected.geometry.dispose()
+    rejected.geometry = new T.BufferGeometry()
+    rejected.geometry.setAttribute(
+      'position',
+      new T.BufferAttribute(new Float32Array(excluded[site].length * 3), 3)
+    )
     points.geometry.dispose()
     points.geometry = new T.BufferGeometry()
     for (const [key, d] of [
@@ -247,6 +319,7 @@ export async function sonar(icons) {
     stop()
     reveal()
   }
+  flags.onchange = reveal
   channel.onchange = () => {
     color()
     render()
@@ -261,6 +334,7 @@ export async function sonar(icons) {
     stop()
     home()
     inspect(-1)
+    flags.checked = false
     stretch.value = 3
     position()
     sweep.value = 1000

@@ -1,5 +1,5 @@
 """Generate web payloads from the tracked observations. No web requests."""
-import json,gzip,csv,struct,math
+import json,gzip,csv,struct
 from pathlib import Path
 from pyproj import Geod
 base=Path("research/output")
@@ -27,11 +27,16 @@ def main():
     save('geometry',meta)
     with gzip.open(base/'near-mark-soundings.csv.gz','rt')as f: returns=list(csv.DictReader(f))
     stats={}
+    exclusions={}
     for site in ('U01','U02'):
         pts=[r for r in returns if r['id']==site and r['good']=='True' and float(r['r'])<310]
         core=[r for r in pts if float(r['r'])<32]
         ref=next(r for r in rows('near-mark-sensitivity') if r['id']==site and r['inner_m']=='96')
         assert len(core)==int(ref['n_core']) and len(set(p['ping']for p in core))==int(ref['n_pings'])
+        rejected=[r for r in returns if r['id']==site and r['good']=='False' and float(r['r'])<310]
+        assert sum(float(r['r'])<125 for r in rejected)==int(ref['rejected_within125'])
+        rejected.sort(key=lambda r:float(r['ts']))
+        exclusions[site]=[[*[round(float(r[k]),4) for k in ('x','y','local_m')],round(float(r['ts'])-1586062800,4)] for r in rejected]
         loc=next(r for r in rows("unbinned-groups") if r['id']==site)
         stats[site]={k:float(ref[k]) for k in ('n_pings','n_core','median_depth_m','median_height_m','delta_db_same_angle','horizontal_m')}
         stats[site].update({k:float(loc[k]) for k in ('lon','lat')})
@@ -41,5 +46,6 @@ def main():
                 f.write(struct.pack('<11f',*[float(r[k])for k in ('x','y','depth','local_m','cal','hor','ping','beam','r','segment')],float(r['ts'])-1586062800))
         print(site,len(pts),len(core))
     save('sites',stats)
+    save('excluded',exclusions)
     save('chips',json.loads(Path('research/notebook.json').read_text())['chips'])
 if __name__=='__main__':main()

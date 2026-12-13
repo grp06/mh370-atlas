@@ -107,3 +107,21 @@ test('Source keys are unique, and each notebook image and data file ships', () =
   for (const f of ['share.jpg', 'media/globe.webp', 'pdf/mh370-search.pdf', 'notebook/index.html'])
     assert.ok(existsSync('public/' + f))
 })
+
+test('Rejected soundings stay in a separate overlay, preserving the documented counts', () => {
+  const excluded = json('excluded')
+  for (const [id, n, near] of [
+    ['U01', 792, 179],
+    ['U02', 184, 32],
+  ]) {
+    const rows = excluded[id]
+    assert.equal(rows.length, n)
+    assert.equal(rows.filter(([x, y]) => Math.hypot(x, y) < 125).length, near)
+    assert.equal(rows.filter(([x, y]) => Math.hypot(x, y) < 32).length, 1)
+    assert.ok(
+      rows.every(
+        ([x, y, z, t], i) => Math.hypot(x, y) < 310 && Number.isFinite(z) && (!i || rows[i - 1][3] <= t)
+      )
+    )
+  }
+})

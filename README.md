@@ -22,7 +22,7 @@ This is an independent investigation of a particular geographic hypothesis, date
 ## Explore the measurements
 
 1. Start with the [four locations](https://mh370-atlas.vercel.app/notebook/#places). Compare the earlier X, the later arrow and bracket, and the gazetteer bounds. Toggle the sonar sources.
-2. In the [3D soundings](https://mh370-atlas.vercel.app/#sonar), drag to orbit, click a dot for its record, or use the arrow keys and Enter. Set the vertical scale to 1×. Replay the pass to see the order of acquisition, then compare U02. The colored dots represent original accepted measurements after subtracting a fitted plane. The 32 m circle is a sampling region.
+2. In the [3D soundings](https://mh370-atlas.vercel.app/#sonar), drag to orbit, click a dot for its record, or use the arrow keys and Enter. Expand the view or set the vertical scale to 1×. Toggle **Show rejected** to see which measurements were excluded. Replay the pass to see the order of acquisition, then compare U02. The colored dots represent original accepted measurements after subtracting a fitted plane. The 32 m circle is a sampling region.
 3. In the [full notebook](https://mh370-atlas.vercel.app/notebook/), inspect the six sonar grids, satellite layers, raw pixel counts, ship reports, acoustic plots and coastal checks. The [100 annotated sources](research/output/references.csv) describe what each source supports.
 4. Review [how we searched](docs/prior-work.md), [the archive questions](docs/archive-questions.md), [the input manifest](research/public-inputs.csv) and [the complete data guide](research/README.md).
 

@@ -94,9 +94,16 @@
             tabindex="0"
             aria-label="3D depth returns. Drag or use arrows to orbit, plus and minus to zoom. Select a point for details."
           ></canvas>
+          <button class="iconbtn" id="expand3" aria-label="Expand 3D view" title="Expand 3D view">
+            <i data-lucide="maximize-2"></i>
+          </button>
           <div class="plotkey">
             <span id="colorScale"></span>
             <div class="colorbar"></div>
+            <label class="flags"
+              ><input type="checkbox" id="rejected" /><span>Show rejected</span></label
+            >
+            <output id="excludedNo" hidden></output>
           </div>
           <div class="readpoint" id="readpoint"></div>
           <div class="mapButtons">
@@ -130,9 +137,9 @@
         /><output id="acquired" class="mono"></output>
       </div>
       <figcaption id="cloudNote">
-        Each dot represents one accepted sounding. Statistics cover the full pass. The ring marks the
-        central sample. Height is relative to a fitted plane, with 50 m grid spacing. Select a point to
-        read its depth and recorded amplitude.
+        Colored dots are accepted soundings. Pink crosses show rejected measurements, excluded from all
+        statistics. The ring marks the central sample. Height is relative to a fitted plane, with 50 m
+        grid spacing. Select a dot to read its depth and amplitude. The figures summarize the full pass.
       </figcaption>
     </figure>
     <div class="below">
