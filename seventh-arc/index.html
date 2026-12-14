@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ships near the final arc | MH370 Evidence Atlas</title>
+    <meta
+      name="description"
+      content="Move the clock and change the assumed altitude to see how close two ships came."
+    />
+    <link rel="canonical" href="https://mh370-atlas.vercel.app/seventh-arc/" />
+    <meta property="og:title" content="Ships near the final arc | MH370 Evidence Atlas" />
+    <meta
+      property="og:description"
+      content="Move the clock and change the assumed altitude to see how close two ships came."
+    />
+    <meta property="og:image" content="https://mh370-atlas.vercel.app/share.jpg" />
+    <meta property="og:url" content="https://mh370-atlas.vercel.app/seventh-arc/" />
+    <meta name="theme-color" content="#060b12" />
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/field.css" />
+  </head>
+  <body class="study" data-study="seventh-arc">
+    <header>
+      <div class="headerInner wrap">
+        <a class="brand" href="/"
+          ><img src="/mark.svg" width="32" alt="" /><b>MH370</b><span>Evidence Atlas</span></a
+        >
+        <div class="back">
+          <a href="/#investigations">All studies</a><a href="/open/#requests">Contribute ↗</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="opening">
+        <div class="heading">
+          <div class="eyebrow"><span class="rule"></span>05 / Satellite timing</div>
+          <h1>Ships near the final arc</h1>
+          <p>
+            Two ships passed close to the curve implied by the last satellite signal. Is that unusual?
+            Change the assumed altitude and replay their reported routes.
+          </p>
+        </div>
+        <figure class="panel" id="viewer">
+          <div class="picks" id="height">
+            <button aria-pressed="true">Sea level</button
+            ><button aria-pressed="false">10 km altitude</button>
+          </div>
+          <div id="track"></div>
+          <div id="readout" class="readout"></div>
+          <div class="scrub">
+            <button id="play">Play</button
+            ><input
+              type="range"
+              min="0"
+              aria-label="Minutes relative to the final exchange"
+              id="time"
+            /><button id="reset">Reset</button>
+          </div>
+          <div id="checks"></div>
+          <figcaption>
+            Times are UTC on 7–8 March 2014. Open dots mark reports. Moving markers interpolate between
+            them. The amber curve stays fixed at the time of the last transmission.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="more">
+        <div>
+          <article id="terms">
+            <h2>What is the seventh arc?</h2>
+            <p>
+              The last satellite exchange at 00:19:29 UTC gives a range to the aircraft. With an assumed
+              altitude that range draws a ring. This view shows part of the ring in the southern Indian
+              Ocean. Changing altitude shifts its position.
+            </p>
+          </article>
+          <article id="ships">
+            <h2>Which ships were nearby?</h2>
+            <p>
+              Two anonymized tracks in the Australian archive are consistent with earlier leads for
+              Stella and Seaheritage. No report gives either ship’s exact location at the exchange. To
+              estimate positions we joined the reports on either side with a constant-speed geodesic. The
+              display between points is approximate. For Stella, the surrounding reports are nearly six
+              hours apart. The estimates are rounded to show how sensitive the calculation is to
+              altitude. The ship’s true location could differ by many kilometres.
+            </p>
+          </article>
+          <article id="controls">
+            <h2>How often did that happen?</h2>
+            <p>
+              We repeated the calculation at the same UTC time on every date in 2014. At sea level at
+              least two tracks came within 10 km on 25 of the 364 other dates. At 10 km altitude that
+              rises to 43. Coverage varies by date. These counts are comparisons within the archive. They
+              give no probability that anyone aboard saw the aircraft.
+            </p>
+          </article>
+          <article id="open">
+            <h2>What could improve it?</h2>
+            <p>
+              Original bridge logs, recordings or more frequent position reports from the gap could
+              tighten these estimates. Neither vessel is implicated in the disappearance.
+            </p>
+          </article>
+        </div>
+        <aside>
+          <div class="micro">Sources &amp; downloads</div>
+          <a href="https://portal.aodn.org.au/details/2a5739e7-0cb8-444a-b83b-b2bc841b"
+            >AMSA tracking archive via IMOS</a
+          ><a href="https://x.com/MikeChillit/status/780139777832124416">Mike Chillit · Stella</a
+          ><a href="https://x.com/MikeChillit/status/984929877274054656">Mike Chillit · Seaheritage</a
+          ><a href="https://doi.org/10.1017/S037346331400068X">Ashton et al. · satellite data</a
+          ><a href="/field/ships.json">Tracks, arcs and daily counts</a
+          ><a href="https://github.com/grp06/mh370-atlas/tree/main/research/field"
+            >Methods and limitations</a
+          ><a href="https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0"
+            >Evidence downloads · v2.0.0</a
+          >
+        </aside>
+      </section>
+      <a class="next" href="/diego-garcia/"><span>Next study</span><b>The recording gap ↗</b></a>
+    </main>
+    <script type="module" src="/src/field.js"></script>
+  </body>
+</html>

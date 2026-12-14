@@ -3,17 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MH370 and the Maldives | Evidence Atlas</title>
+    <title>MH370 | Indian Ocean Evidence Atlas</title>
     <meta
       name="description"
-      content="Explore the satellite timing, original sonar returns, satellite imagery, underwater recordings and drift tests behind an independent investigation of the Maldives and Chagos hypothesis. No aircraft wreckage was identified."
+      content="Explore seven independent investigations into MH370, with the satellite timing ring, night imagery, sonar records and ship tracks. No aircraft wreckage was identified."
     />
     <meta name="theme-color" content="#060b12" />
     <meta name="referrer" content="no-referrer" />
-    <meta property="og:title" content="MH370 and the Maldives | Evidence Atlas" />
+    <meta property="og:title" content="MH370 | Indian Ocean Evidence Atlas" />
     <meta
       property="og:description"
-      content="One location hypothesis, tested against five lines of evidence. Inspect the measurements and reproduce the results."
+      content="Explore seven investigations into MH370, from satellite measurements to deep-sea sonar. No identifiable wreckage was found."
     />
     <meta property="og:image" content="https://mh370-atlas.vercel.app/share.jpg" />
     <meta
@@ -24,9 +24,10 @@
     <link rel="canonical" href="https://mh370-atlas.vercel.app/" />
     <link rel="icon" href="/mark.svg" />
     <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/field.css" />
   </head>
   <body id="top">
-    <a href="#timing" class="skip">Skip to the evidence</a>
+    <a href="#investigations" class="skip">Skip to the evidence</a>
     <header>
       <div class="headerInner wrap">
         <a href="#top" class="brand" aria-label="MH370 Evidence Atlas home"
@@ -34,8 +35,8 @@
           ><span>Evidence Atlas</span></a
         >
         <nav aria-label="Main">
-          <a href="#top" class="selected">Overview</a><a href="#timing">Evidence</a
-          ><a href="#methods">Methods</a><a href="#sources">Sources</a>
+          <a href="#top" class="selected">Overview</a><a href="#investigations">Studies</a
+          ><a href="#timing">Maldives</a><a href="/open/">Contribute</a>
         </nav>
         <div class="extras">
           <a class="gh" href="https://github.com/grp06/mh370-atlas" target="_blank" rel="noopener"
@@ -56,17 +57,18 @@
         <div id="stars"></div>
         <div class="space wrap">
           <div class="introcopy">
-            <div class="eyebrow"><span class="rule"></span>Independent investigation</div>
-            <h1>MH370 <em>and</em><br />the Maldives</h1>
+            <div class="eyebrow"><span class="rule"></span>Indian Ocean · Independent research</div>
+            <h1>MH370<br /><em>Evidence Atlas</em></h1>
             <p>
-              Could the aircraft have gone down near the Chagos Trench? The closest point in the trough
-              lies <strong>3,391&nbsp;km</strong> from the final satellite ring. We found no identifiable
-              wreckage.
+              What can satellite signals, ship logs and sonar tell us about the disappearance of MH370?
+              Explore <strong>seven investigations</strong> and the limits of the evidence. We found no
+              identifiable aircraft wreckage.
             </p>
             <div class="actions">
-              <a class="primary" href="#timing">Explore the evidence <i data-lucide="arrow-down"></i></a
-              ><a class="report" href="/pdf/mh370-search.pdf" target="_blank" rel="noopener"
-                ><i data-lucide="file-text"></i>Read report<i data-lucide="arrow-up-right"></i
+              <a class="primary" href="#investigations"
+                >Explore studies <i data-lucide="arrow-down"></i></a
+              ><a class="report" href="/open/"
+                ><i data-lucide="file-text"></i>Open questions<i data-lucide="arrow-up-right"></i
               ></a>
             </div>
           </div>
@@ -91,7 +93,64 @@
             </div>
           </div>
         </div>
-        <div class="wrap rail" id="rail"></div>
+      </section>
+      <section id="investigations" class="wrap directory">
+        <div class="directoryTitle">
+          <h2>Investigations</h2>
+          <a href="/open/#log">Research log ↗</a>
+        </div>
+        <div class="cards">
+          <a href="/sumatra/"
+            ><div class="micro">01 &nbsp; / &nbsp; Night imagery</div>
+            <h3>The light off Sumatra</h3>
+            <p>Compare the proposed sighting with five other lights in the satellite archive.</p>
+            <span aria-hidden="true">↗</span></a
+          ><a href="/sonar/"
+            ><div class="micro">02 &nbsp; / &nbsp; Southern Indian Ocean</div>
+            <h3>Two passes over the same seabed</h3>
+            <p>Inspect 59 pairs of sonar images, then compare them with four known shipwrecks.</p>
+            <span aria-hidden="true">↗</span></a
+          ><a href="/voyages/"
+            ><div class="micro">03 &nbsp; / &nbsp; Ship archives</div>
+            <h3>Who recorded the trough?</h3>
+            <p>Replay Isabu’s passage and trace the search for missing recordings.</p>
+            <span aria-hidden="true">↗</span></a
+          ><a href="/chagos/"
+            ><div class="micro">04 &nbsp; / &nbsp; Seafloor mapping</div>
+            <h3>The Chagos Trough</h3>
+            <p>Separate 4,221 historical observations from modeled terrain.</p>
+            <span aria-hidden="true">↗</span></a
+          ><a href="/seventh-arc/"
+            ><div class="micro">05 &nbsp; / &nbsp; Satellite timing</div>
+            <h3>Ships near the final arc</h3>
+            <p>Move the clock and change the assumed altitude to see how close two ships came.</p>
+            <span aria-hidden="true">↗</span></a
+          ><a href="/diego-garcia/"
+            ><div class="micro">06 &nbsp; / &nbsp; Underwater sound</div>
+            <h3>The recording gap</h3>
+            <p>Compare the reported gap at Diego Garcia with the last satellite transmission.</p>
+            <span aria-hidden="true">↗</span></a
+          ><a href="#timing"
+            ><div class="micro">07 &nbsp; / &nbsp; Original study</div>
+            <h3>The Maldives hypothesis</h3>
+            <p>
+              Explore the timing ring, the U01 sonar rise, satellite imagery, acoustic tests and drift.
+            </p>
+            <span aria-hidden="true">↗</span></a
+          ><a class="help" href="/open/"
+            ><div class="micro">Open questions</div>
+            <h3>Can you help?</h3>
+            <p>We’re looking for original survey files, instrument logs and independent measurements.</p>
+            <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <section id="original" class="wrap">
+        <div class="directoryTitle">
+          <h2>The Maldives hypothesis</h2>
+          <a href="/pdf/mh370-search.pdf">Original report ↗</a>
+        </div>
+        <div class="rail" id="rail"></div>
       </section>
       <div id="chapters"></div>
     </main>
@@ -101,7 +160,7 @@
           ><img src="/mark.svg" alt="" width="30" height="30" /><b>MH370</b
           ><span>Evidence Atlas</span></a
         >
-        <p>Independent research · 12 December 2026</p>
+        <p>Independent research · Updated 14 December 2026</p>
         <a href="#top">Back to top ↑</a>
       </div>
     </footer>

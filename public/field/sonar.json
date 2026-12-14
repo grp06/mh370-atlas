@@ -1,0 +1,297 @@
+[
+ [
+  "match-1636",
+  "Multiple lobes",
+  "Broad paired arcs and repeated bright lobes with extended shadows."
+ ],
+ [
+  "match-377",
+  "Edge nearby",
+  "Tiny paired accent at a large change in intensity on AUV. Narrow S-shaped return with flanks on deep tow."
+ ],
+ [
+  "match-2398",
+  "Edge nearby",
+  "A bright ridge and shadow merge with an inclined strip boundary. A dark return in deep tow continues over 100 m."
+ ],
+ [
+  "match-4254",
+  "Long ridge",
+  "Curving ledge and shadow extend over 200 m in both images."
+ ],
+ [
+  "match-1157",
+  "Large dark region",
+  "Large low-return region ends in a tiny hook. Nearby strip junction in the other image."
+ ],
+ [
+  "match-3709",
+  "Large dark region",
+  "Large angular black centre among overlapping stripes."
+ ],
+ [
+  "match-1084",
+  "Long ridge",
+  "Wedge with a long shadow along a diagonal over 200 m. Similar surrounding texture."
+ ],
+ [
+  "match-1366",
+  "Edge nearby",
+  "Curved front at a change in intensity. Shadow changes sides."
+ ],
+ [
+  "match-1087",
+  "Paired small marks",
+  "Small bright and dark oblong in both images. Similar features on both sides."
+ ],
+ [
+  "match-2090",
+  "Multiple lobes",
+  "Bright tips and dark lobes among other shadows. No isolated repeating arrangement."
+ ],
+ [
+  "match-3240",
+  "Edge nearby",
+  "Broad dark halo with a bright crescent close to a strip edge."
+ ],
+ [
+  "match-6018",
+  "Edge nearby",
+  "Several changes in intensity intersect a dashed diagonal trail that crosses the panel."
+ ],
+ [
+  "match-4319",
+  "Long ridge",
+  "Dark ridge crosses the frame and joins a sharp linear boundary."
+ ],
+ [
+  "match-6059",
+  "Multiple lobes",
+  "Irregular dark centres scattered throughout the window."
+ ],
+ [
+  "match-2980",
+  "Long ridge",
+  "Diagonal ridges continue through the strip."
+ ],
+ [
+  "match-4274",
+  "Edge nearby",
+  "Tiny hook at a change in intensity. Similar marks recur in a chain."
+ ],
+ [
+  "dual-41",
+  "Long ridge",
+  "Elongated bright return in both images joins a shadow across the strip."
+ ],
+ [
+  "dual-189",
+  "Long ridge",
+  "Thin dark and bright line across the full window."
+ ],
+ [
+  "dual-224",
+  "Paired small marks",
+  "Dark lobe in deep tow offset from thin parallel bright patches in AUV."
+ ],
+ [
+  "dual-244",
+  "Same patch",
+  "Second detector near match-377."
+ ],
+ [
+  "dual-312",
+  "Same patch",
+  "Second detector near match-1084."
+ ],
+ [
+  "dual-329",
+  "Long ridge",
+  "Several diagonal ridges with shadows."
+ ],
+ [
+  "dual-333",
+  "Same patch",
+  "Second detector near match-1087."
+ ],
+ [
+  "dual-389",
+  "Long ridge",
+  "Small section of a long linear return aligned with a strip."
+ ],
+ [
+  "dual-535",
+  "Multiple lobes",
+  "Many small high-contrast patches on a striped background."
+ ],
+ [
+  "dual-571",
+  "Thin line",
+  "A straight thin bright streak roughly 250 m long cuts across many parallel features."
+ ],
+ [
+  "dual-692",
+  "Long ridge",
+  "Curved tapering shadows follow a linear trend."
+ ],
+ [
+  "dual-749",
+  "Long ridge",
+  "Nested curved bright lines."
+ ],
+ [
+  "dual-782",
+  "Multiple lobes",
+  "Arc with a dark crescent. Similar nearby shadows."
+ ],
+ [
+  "dual-891",
+  "Long ridge",
+  "Line at the angle of neighbouring ridges."
+ ],
+ [
+  "dual-1007",
+  "Long ridge",
+  "Hook on a flank of a broad curve."
+ ],
+ [
+  "dual-1428",
+  "Same patch",
+  "Second detector near match-4254."
+ ],
+ [
+  "dual-2077",
+  "Thin line",
+  "Linear trace cutting across another shadow."
+ ],
+ [
+  "dual-2183",
+  "Diffuse",
+  "Fine irregular texture with faint circular edges."
+ ],
+ [
+  "dual-2988",
+  "Multiple lobes",
+  "Rough field of broad shadows."
+ ],
+ [
+  "dual-3601",
+  "Thin line",
+  "Set of parallel streaks."
+ ],
+ [
+  "dual-3773",
+  "Long ridge",
+  "Irregular broad ridges and fan-shaped shadow."
+ ],
+ [
+  "dual-4155",
+  "Thin line",
+  "Linear trace with a dark lobe and isolated points."
+ ],
+ [
+  "dual-4229",
+  "Edge nearby",
+  "Two thin streaks across an intensity change with a broad dark lobe."
+ ],
+ [
+  "dual-4487",
+  "Edge nearby",
+  "Tiny bright fleck at strip edge. No clear counterpart."
+ ],
+ [
+  "dual-5219",
+  "Edge nearby",
+  "Long diagonal boundary across the image."
+ ],
+ [
+  "dual-5373",
+  "One strong view",
+  "Two isolated dark dents in GO Phoenix. No conspicuous deep tow counterpart."
+ ],
+ [
+  "dual-6538",
+  "Long ridge",
+  "Broad dark ridged feature spanning the window."
+ ],
+ [
+  "dual-7184",
+  "Edge nearby",
+  "Sharp crossing of image seams and a faint stripe."
+ ],
+ [
+  "dual-7185",
+  "Edge nearby",
+  "Speckle on an intensity boundary."
+ ],
+ [
+  "dual-7188",
+  "Long ridge",
+  "Many angular ridges and a strip boundary."
+ ],
+ [
+  "dual-7195",
+  "Diffuse",
+  "Diffuse mound-shaped tones."
+ ],
+ [
+  "dual-7248",
+  "Long ridge",
+  "Long ridge with a bright tip beside a seam in deep tow."
+ ],
+ [
+  "dual-7912",
+  "Multiple lobes",
+  "Many elongated returns with a shared orientation."
+ ],
+ [
+  "dual-7930",
+  "Edge nearby",
+  "Faint irregular fine streaks beside a strong diagonal edge."
+ ],
+ [
+  "dual-8071",
+  "Edge nearby",
+  "Faint striped texture and a sharp seam in deep tow."
+ ],
+ [
+  "dual-8077",
+  "One strong view",
+  "Strong light and dark patch in AUV. No localized deep tow counterpart."
+ ],
+ [
+  "dual-8143",
+  "Long ridge",
+  "Scalloped ridge between two strip boundaries."
+ ],
+ [
+  "dual-8501",
+  "Long ridge",
+  "Broad lobe containing a long streak."
+ ],
+ [
+  "dual-8675",
+  "Thin line",
+  "Several straight parallel features cross the panel."
+ ],
+ [
+  "dual-8902",
+  "Long ridge",
+  "Linear ridge with shadows."
+ ],
+ [
+  "dual-9033",
+  "Thin line",
+  "Pair of parallel light streaks roughly 150 m long in both AUV and deep tow."
+ ],
+ [
+  "dual-9105",
+  "Multiple lobes",
+  "Patch of curved rough returns near a margin."
+ ],
+ [
+  "dual-9326",
+  "Diffuse",
+  "Low contrast line without a clear end."
+ ]
+]

@@ -1,0 +1,4 @@
+area,cells,area_km2,predicted,mixed,median_point_gap_km,pct_centres_within_1km,pct_centres_within_5km,pct_centres_within_10km
+whole box,518400,110141.8,512563,5837,6.22,7.7,42.68,67.42
+depth at least 5000 m,91808,19490.3,90627,1181,6.93,7.4,40.02,62.92
+depth at least 5300 m,19087,4057.7,18643,444,3.39,13.19,63.68,80.95

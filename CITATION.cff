@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this edition of the atlas and the original datasets you use."
+title: "MH370 Evidence Atlas"
+type: software
+authors:
+  - family-names: Pickett
+    given-names: George
+version: 2.0.0
+date-released: 2026-12-14
+repository-code: "https://github.com/grp06/mh370-atlas"
+url: "https://mh370-atlas.vercel.app/"

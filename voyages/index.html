@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Who recorded the trough? | MH370 Evidence Atlas</title>
+    <meta
+      name="description"
+      content="Replay Isabu’s passage and trace the search for missing recordings."
+    />
+    <link rel="canonical" href="https://mh370-atlas.vercel.app/voyages/" />
+    <meta property="og:title" content="Who recorded the trough? | MH370 Evidence Atlas" />
+    <meta
+      property="og:description"
+      content="Replay Isabu’s passage and trace the search for missing recordings."
+    />
+    <meta property="og:image" content="https://mh370-atlas.vercel.app/share.jpg" />
+    <meta property="og:url" content="https://mh370-atlas.vercel.app/voyages/" />
+    <meta name="theme-color" content="#060b12" />
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/field.css" />
+  </head>
+  <body class="study" data-study="voyages">
+    <header>
+      <div class="headerInner wrap">
+        <a class="brand" href="/"
+          ><img src="/mark.svg" width="32" alt="" /><b>MH370</b><span>Evidence Atlas</span></a
+        >
+        <div class="back">
+          <a href="/#investigations">All studies</a><a href="/open/#requests">Contribute ↗</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="opening">
+        <div class="heading">
+          <div class="eyebrow"><span class="rule"></span>03 / Ship archives</div>
+          <h1>Who recorded the trough?</h1>
+          <p>
+            A study of marine aerosols preserved a ship’s route across the Chagos Trough. We used its
+            navigation records to narrow a request for sonar data.
+          </p>
+        </div>
+        <figure class="panel" id="viewer">
+          <div class="charthead">R/V Isabu <span>12–13 April 2024</span></div>
+          <div id="track"></div>
+          <div class="readout" id="readout"></div>
+          <div class="scrub">
+            <button id="play">Play</button
+            ><input type="range" min="0" aria-label="Time along the Isabu passage" id="time" /><button
+              id="reset"
+            >
+              Reset
+            </button>
+          </div>
+          <figcaption>
+            The upper trace follows the ship. The lower trace samples the GEBCO depth grid along that
+            route. Amber marks water modeled at 5,000 m or deeper. Depths are estimates.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="more">
+        <div>
+          <article id="route">
+            <h2>What did we recover?</h2>
+            <p>
+              The published series contains <strong>27,697</strong> consecutive one-second positions
+              inside the study box. The ship traveled 182.4 km between 21:12:19 UTC on April 12 and
+              04:53:55 on April 13. About 25.6 km crossed cells modeled at least 5,000 m deep. We sampled
+              the route at one-minute intervals for display and kept each threshold crossing.
+            </p>
+          </article>
+          <article id="paper">
+            <h2>A second lead on disc</h2>
+            <p>
+              The Sagar Kanya SK323 report says the deep echo sounder and sub-bottom profiler recorded
+              throughout the cruise and the data were copied to CDs. The trough crossing was on 2
+              September 2015. A separate multibeam survey on September 7 cannot establish that multibeam
+              was running five days earlier.
+            </p>
+          </article>
+          <article id="others">
+            <h2>Other leads from the search</h2>
+            <p>
+              Sagar Nidhi crossed deep water in 2016. Hakuho Maru’s January 8 transit was nine days
+              before the listed multibeam work. Pacific Marlin’s 651 processed observations inside the
+              box are distinct from its raw recording, which stayed about 85 km west. The documented
+              range of HMS Protector’s system may have been too short. These leads still need original
+              recording logs.
+            </p>
+          </article>
+          <article id="records">
+            <h2>What remains open?</h2>
+            <p>
+              We requested Sagar Kanya and Isabu records. Navigation establishes where the ship went.
+              Only instrument logs and recordings can establish what the crew measured. The earlier
+              register listed 2,249 candidate hull identifiers and 61 equipment leads. We have not
+              recovered the full register. A possible ship identity, a confirmed transit and a recording
+              of the deep floor are three different claims.
+            </p>
+            <div class="links"><a href="/open/#requests">See the recording requests</a></div>
+          </article>
+        </div>
+        <aside>
+          <div class="micro">Sources &amp; downloads</div>
+          <a href="https://doi.org/10.6084/m9.figshare.31315192.v3">Ahn et al. · navigation data</a
+          ><a
+            href="https://web.archive.org/web/20231205084713id_/https://npdc.ncpor.res.in/npdc/cruisdatadownload.jsp?filename=%2FCruiseSummary%2FSK323.pdf&amp;name=SK323.pdf#page=7"
+            >SK323 report · page 7</a
+          ><a href="https://opensci.aori.u-tokyo.ac.jp/cruise/info/KH-15-5">KH-15-5 inventory</a
+          ><a href="https://x.com/georgepickett/status/2132028293121761672">Initial vessel leads</a
+          ><a href="/field/isabu.json">Isabu display track</a
+          ><a href="https://github.com/grp06/mh370-atlas/tree/main/research/field"
+            >Methods and limitations</a
+          ><a href="https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0"
+            >Evidence downloads · v2.0.0</a
+          >
+        </aside>
+      </section>
+      <a class="next" href="/chagos/"><span>Next study</span><b>The Chagos Trough ↗</b></a>
+    </main>
+    <script type="module" src="/src/field.js"></script>
+  </body>
+</html>

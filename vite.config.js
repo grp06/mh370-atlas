@@ -13,6 +13,12 @@ export default defineConfig({
   ],
   build: {
     rolldownOptions: {
+      input: [
+        'index.html',
+        ...['sumatra', 'sonar', 'voyages', 'chagos', 'seventh-arc', 'diego-garcia', 'open'].map(
+          (p) => p + '/index.html'
+        ),
+      ],
       output: {
         codeSplitting: {
           groups: [

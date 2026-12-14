@@ -1,12 +1,30 @@
-# MH370 and the Maldives
+# MH370 Evidence Atlas
 
-[Explore the atlas](https://mh370-atlas.vercel.app) · [Read the illustrated report](public/pdf/mh370-search.pdf) · [Get the offline notebook and data](https://github.com/grp06/mh370-atlas/releases/tag/v1.0.0)
+[Explore the atlas](https://mh370-atlas.vercel.app/) · [Download the new evidence](https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0) · [Read the research log](CHANGELOG.md) · [Contribute a source](https://mh370-atlas.vercel.app/open/)
 
-[![The Indian Ocean and the final timing ring, with the distance from the Chagos Trough marked](public/share.jpg)](https://mh370-atlas.vercel.app)
+[![The Indian Ocean and the final timing ring, with the distance from the Chagos Trough marked](public/share.jpg)](https://mh370-atlas.vercel.app/)
 
-**We found no identifiable MH370 wreckage.** The nearest corner of the mapped Chagos Trough lies about 3,391 km from the final satellite timing ring in our reconstruction. One survey crossed a different proposed location in the Maldives. It recorded an unexplained rise we labeled U01. That pass missed the trough.
+**We found no identifiable MH370 wreckage.** This independent investigation examines seven questions about the Indian Ocean search. The atlas lets you inspect real measurements, change assumptions and see where the records run out. The maps are unsuitable for navigation. No review point is a recommended recovery target.
 
-This is an independent investigation of a particular geographic hypothesis, dated 12 December 2026. It cannot establish where MH370 came down. No review point is a recommended recovery target. The maps are unsuitable for navigation.
+## Seven investigations
+
+| Study | What you can check |
+| --- | --- |
+| [The Sumatra light](https://mh370-atlas.vercel.app/sumatra/) | Compare six detector windows recovered from the satellite archive. The flight scores on 182 other nights survive as summary counts. |
+| [Overlapping sonar](https://mh370-atlas.vercel.app/sonar/) | Review 59 paired images alongside four known wrecks. Image boundaries complicate the apparent match 14.7 m apart. |
+| [Ship recordings](https://mh370-atlas.vercel.app/voyages/) | Follow Isabu for 182.4 km through the box. A track does not establish whether an instrument was recording. |
+| [Chagos Trough](https://mh370-atlas.vercel.app/chagos/) | Explore 20 historical surveys and the gap in direct coverage. [One-page chart](public/pdf/chagos-trough.pdf) |
+| [The seventh arc](https://mh370-atlas.vercel.app/seventh-arc/) | Repeat the same ship comparison across 2014 at two assumed aircraft altitudes. |
+| [Diego Garcia](https://mh370-atlas.vercel.app/diego-garcia/) | Compare three readings of a reported recording gap against an illustrative sound travel time. |
+| [The Maldives hypothesis](https://mh370-atlas.vercel.app/#timing) | Explore the original timing, sonar, imagery, underwater sound and drift checks. |
+
+The [new research guide](research/field/README.md) distinguishes analyses rebuilt from source, recovered review sheets and historical summaries. The [open questions](https://mh370-atlas.vercel.app/open/) identify the specific records that could help. Please keep correspondence private.
+
+## Original investigation · 12 December 2026
+
+[Illustrated report](public/pdf/mh370-search.pdf) · [Original notebook and evidence](https://github.com/grp06/mh370-atlas/releases/tag/v1.0.0)
+
+The nearest corner of the mapped Chagos Trough lies about 3,391 km from the final satellite timing ring in our reconstruction. One survey crossed a different proposed location in the Maldives. It recorded an unexplained rise we labeled U01. That pass missed the trough.
 
 ## What we measured
 
@@ -36,9 +54,9 @@ npm test
 npm run dev
 ```
 
-Open the local URL printed by Vite. In another terminal, `npm run test:browser` checks the five chapters and notebook on desktop and mobile. This uses an installed Chromium-compatible browser. Set `CHROME_PATH` if needed and `ATLAS_URL` to test another server. `npm run build` writes the static site to `dist/`. `npm run preview` serves it.
+Open the local URL printed by Vite. In another terminal, `npm run test:browser` checks the seven studies, interactive controls and notebook on desktop and mobile. This uses an installed Chromium-compatible browser. Set `CHROME_PATH` if needed and `ATLAS_URL` to test another server. `npm run build` writes the static site to `dist/`. `npm run preview` serves it.
 
-## Reproduce the checks
+## Reproduce the original checks
 
 Download the [evidence ZIP](https://github.com/grp06/mh370-atlas/releases/download/v1.0.0/mh370-data.zip) and [release checksums](https://github.com/grp06/mh370-atlas/releases/download/v1.0.0/SHA256SUMS) to an empty directory. Run these commands there. The first data check uses only Python’s standard library.
 
@@ -65,7 +83,7 @@ The ZIP includes the critical processed GSF segment, 25 m GeoTIFFs, two unproces
 | Path | Purpose |
 | --- | --- |
 | [src](src) | Three.js globe, per-sounding renderer, interactive maps, pixel and waveform viewers, and searchable references |
-| [public](public) | Browser-ready measurements, imagery, audio, illustrated report and online notebook |
+| [public](public) | Browser-ready data, sonar sheets, imagery, audio, reports and online notebook |
 | [research/output](research/output) | 111 indexed tables and layers, plus the Addu source record |
 | [research/scripts](research/scripts) | Analysis, catalog searches, cross-checks and original notebook templates |
 | [tools](tools) | Browser data preparation, rendering and notebook builds. See the [build notes](docs/data-formats.md). |

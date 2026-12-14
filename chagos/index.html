@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Chagos Trough | MH370 Evidence Atlas</title>
+    <meta name="description" content="Separate 4,221 historical observations from modeled terrain." />
+    <link rel="canonical" href="https://mh370-atlas.vercel.app/chagos/" />
+    <meta property="og:title" content="The Chagos Trough | MH370 Evidence Atlas" />
+    <meta
+      property="og:description"
+      content="Separate 4,221 historical observations from modeled terrain."
+    />
+    <meta property="og:image" content="https://mh370-atlas.vercel.app/share.jpg" />
+    <meta property="og:url" content="https://mh370-atlas.vercel.app/chagos/" />
+    <meta name="theme-color" content="#060b12" />
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/field.css" />
+  </head>
+  <body class="study" data-study="chagos">
+    <header>
+      <div class="headerInner wrap">
+        <a class="brand" href="/"
+          ><img src="/mark.svg" width="32" alt="" /><b>MH370</b><span>Evidence Atlas</span></a
+        >
+        <div class="back">
+          <a href="/#investigations">All studies</a><a href="/open/#requests">Contribute ↗</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="opening">
+        <div class="heading">
+          <div class="eyebrow"><span class="rule"></span>04 / Seafloor mapping</div>
+          <h1>The Chagos Trough</h1>
+          <p>
+            What parts of the deep floor have ships actually measured? On the map, switch between
+            terrain, source types and historical readings.
+          </p>
+        </div>
+        <figure class="panel" id="viewer">
+          <a href="/field/trough.html" class="mapCover"
+            ><img src="/field/trough.png" alt="Shaded bathymetry of the trough" /><strong
+              >Explore the full map ↗</strong
+            ></a
+          >
+          <div class="readout">73°–74.5° E &nbsp; / &nbsp; 9°–3° S &nbsp; / &nbsp; 110,142 km²</div>
+          <figcaption>
+            The shaded grid is a model. Open the map to inspect individual readings, survey profiles and
+            the three changed cells.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="more">
+        <div>
+          <article id="archive">
+            <h2>Twenty historical surveys</h2>
+            <p>
+              Of 4,221 records in the box, 3,296 report a corrected depth. Another 925 are echo travel
+              times. The surveys date from 1960 to 1996. They describe the shape of the floor before the
+              flight. The subsequent review of two Wilkes microfilm reels is still awaiting a complete
+              data release.
+            </p>
+          </article>
+          <article id="floor">
+            <h2>Where do the estimates start?</h2>
+            <p>
+              The full box includes slopes. In the portion at least 5,000 m deep, GEBCO marks 90,627 of
+              91,808 cells as gravity-predicted. The remaining 1,181 have mixed inputs. Zooming in cannot
+              resolve individual objects on a grid with cells about 460 m wide.
+            </p>
+          </article>
+          <article id="changes">
+            <h2>Three apparent changes</h2>
+            <p>
+              Three apparent differences in newer maps coincided with archived ship readings from 1995
+              and 1996. A newer map can incorporate old surveys. A change between editions does not date
+              a change on the seafloor.
+            </p>
+          </article>
+          <article id="next">
+            <h2>What would fill the gap?</h2>
+            <p>
+              We found no public, post-2014 imagery in this box that resolves aircraft debris. That gap
+              leaves the floor untested at the required scale. The 3,391 km satellite timing discrepancy
+              remains strong evidence against this location.
+            </p>
+            <div class="links">
+              <a href="/voyages/">See the vessel leads</a>
+              <a href="/#timing">Check the timing calculation</a>
+            </div>
+          </article>
+        </div>
+        <aside>
+          <div class="micro">Sources &amp; downloads</div>
+          <a href="/field/trough.html">Open the interactive map</a
+          ><a href="/pdf/chagos-trough.pdf">Read the one-page report</a
+          ><a href="https://github.com/grp06/mh370-atlas/releases/download/v2.0.0/chagos-evidence.zip"
+            >Offline map, data and code · ZIP</a
+          ><a href="https://www.gebco.net/data-products-gridded-bathymetry-data/gebco2026-grid"
+            >GEBCO 2026 grid</a
+          ><a href="https://www.ncei.noaa.gov/maps/bathymetry/">NOAA bathymetric archive</a
+          ><a href="https://github.com/grp06/mh370-atlas/tree/main/research/field"
+            >Methods and limitations</a
+          ><a href="https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0"
+            >Evidence downloads · v2.0.0</a
+          >
+        </aside>
+      </section>
+      <a class="next" href="/seventh-arc/"><span>Next study</span><b>Ships near the final arc ↗</b></a>
+    </main>
+    <script type="module" src="/src/field.js"></script>
+  </body>
+</html>

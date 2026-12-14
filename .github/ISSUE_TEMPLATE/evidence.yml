@@ -1,0 +1,25 @@
+name: Evidence or correction
+description: Point to a record, report a mistake, or propose a check.
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Please omit private contact details, restricted files and personal correspondence.
+  - type: input
+    id: study
+    attributes:
+      label: Which study or measurement?
+      placeholder: For example, Isabu navigation in April 2024
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What did you find?
+      description: Include a public link, date, time zone, coordinates, units or page numbers where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How could someone check it?
+      description: What would this observation change? What remains uncertain?

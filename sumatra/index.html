@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The light off Sumatra | MH370 Evidence Atlas</title>
+    <meta
+      name="description"
+      content="Compare the proposed sighting with five other lights in the satellite archive."
+    />
+    <link rel="canonical" href="https://mh370-atlas.vercel.app/sumatra/" />
+    <meta property="og:title" content="The light off Sumatra | MH370 Evidence Atlas" />
+    <meta
+      property="og:description"
+      content="Compare the proposed sighting with five other lights in the satellite archive."
+    />
+    <meta property="og:image" content="https://mh370-atlas.vercel.app/share.jpg" />
+    <meta property="og:url" content="https://mh370-atlas.vercel.app/sumatra/" />
+    <meta name="theme-color" content="#060b12" />
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/field.css" />
+  </head>
+  <body class="study" data-study="sumatra">
+    <header>
+      <div class="headerInner wrap">
+        <a class="brand" href="/"
+          ><img src="/mark.svg" width="32" alt="" /><b>MH370</b><span>Evidence Atlas</span></a
+        >
+        <div class="back">
+          <a href="/#investigations">All studies</a><a href="/open/#requests">Contribute ↗</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="opening">
+        <div class="heading">
+          <div class="eyebrow"><span class="rule"></span>01 / Night imagery</div>
+          <h1>The light off Sumatra</h1>
+          <p>
+            Two lights in a scan from 7 March 2014 fit a reconstruction of the flight. How often could a
+            light from another night fit just as well?
+          </p>
+        </div>
+        <figure class="panel" id="viewer">
+          <label class="choose"
+            >Compare A with<select id="choice">
+              <option>B · same pass</option>
+              <option>6 April 2014</option>
+              <option>11 March 2016</option>
+              <option>1 November 2016</option>
+              <option>3 November 2013</option>
+            </select></label
+          >
+          <div class="lights">
+            <div>
+              <canvas
+                tabindex="0"
+                aria-label="A · proposed sighting detector samples. Use arrows to inspect values."
+                width="310"
+                height="310"
+                id="light0"
+              ></canvas
+              ><b id="label0">A · proposed sighting</b><output id="peak0"></output>
+            </div>
+            <div>
+              <canvas
+                tabindex="0"
+                aria-label="Comparison detector samples. Use arrows to inspect values."
+                width="310"
+                height="310"
+                id="light1"
+              ></canvas
+              ><b id="label1">Comparison</b><output id="peak1"></output>
+            </div>
+          </div>
+          <div id="probe" class="readout"></div>
+          <figcaption>
+            Move over either scan or use the arrow keys. Both show 31 × 31 detector samples at the same
+            scale, in scan order. Missing values appear in blue. Units are nW cm⁻² sr⁻¹.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="more">
+        <div>
+          <article id="observed">
+            <h2>What did the satellite see?</h2>
+            <p>
+              Bobby Ulich and Fredrik Bodin proposed that a light in a Suomi NPP image might be MH370. We
+              retrieved the radiance values from the public archive. At about 18:55 UTC, the brightest
+              sample at A measured 0.934 nW cm⁻² sr⁻¹. A second light, B, appeared about 73 km away. A
+              single exposure gives us no measured height or direction of travel.
+            </p>
+          </article>
+          <article id="replay">
+            <h2>How unusual was the fit?</h2>
+            <p>
+              In the weekend analysis, two of 896 compact offshore lights fit all 13 later satellite
+              measurements within twice the assumed errors. That comparison assumed level cruise. It
+              excluded the last two frequency readings, which both routes missed badly, and retained both
+              final timing readings. We then used lights from other nights with the 2014 flight
+              constraints. On <strong>54 of 182</strong> comparison nights a light scored at least as
+              well as A. On 33 it also matched or exceeded A’s contrast and prominence. These counts
+              describe the search procedure. They cannot tell us the probability that A was the aircraft.
+            </p>
+          </article>
+          <article id="controls">
+            <h2>Which nights are shown?</h2>
+            <p>
+              The four other dates passed a separate, stricter comparison that included the earlier
+              flight, a 10 km radar tolerance and two brightness measures within 25% of A. We recovered
+              all six detector windows from source. Only summary counts survive from the full 182-night
+              test. We have not independently reproduced the full replay for this edition.
+            </p>
+            <div class="links"><a href="/field/replay.csv">Download the recorded counts</a></div>
+          </article>
+          <article id="open">
+            <h2>What could distinguish an aircraft?</h2>
+            <p>
+              An independently timed second observation could show motion. The complete candidate list
+              and selection rules for the original claim would also let others test whether the same
+              light wins under different assumptions.
+            </p>
+          </article>
+        </div>
+        <aside>
+          <div class="micro">Sources &amp; downloads</div>
+          <a
+            href="https://mh370.radiantphysics.com/2026/12/13/was-mh370-detected-by-an-earth-observation-satellite/"
+            >The proposed sighting</a
+          ><a href="https://worldbank.github.io/OpenNightLights/wb-light-every-night-readme.html"
+            >Light Every Night archive</a
+          ><a href="https://doi.org/10.1017/S037346331400068X">Satellite communications analysis</a
+          ><a href="/field/light-0.json">Detector values and source URLs</a
+          ><a href="https://github.com/grp06/mh370-atlas/tree/main/research/field"
+            >Methods and limitations</a
+          ><a href="https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0"
+            >Evidence downloads · v2.0.0</a
+          >
+        </aside>
+      </section>
+      <a class="next" href="/sonar/"><span>Next study</span><b>Two passes over the same seabed ↗</b></a>
+    </main>
+    <script type="module" src="/src/field.js"></script>
+  </body>
+</html>

@@ -135,7 +135,7 @@ document.addEventListener('click', (e) => {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && $('menu').getAttribute('aria-expanded') === 'true') $('menu').click()
 })
-const nav = Array.from(document.querySelectorAll('nav a'))
+const nav = Array.from(document.querySelectorAll('nav a[href^="#"]'))
 function active() {
   let index = 0
   nav.slice(1).forEach((a, i) => {

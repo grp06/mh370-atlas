@@ -34,7 +34,10 @@ try {
     if (width < 500) {
       await el('menu').click()
       await p.locator('nav a[href="#timing"]').click()
-    } else await p.locator('.primary').click()
+    } else {
+      await p.locator('.primary').click()
+      await p.locator('.cards a[href="#timing"]').click()
+    }
     await p.waitForSelector('#rangeMap[width]')
     await ready('km', '3,391')
     await el('place').selectOption('witness')

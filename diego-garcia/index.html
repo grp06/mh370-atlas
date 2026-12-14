@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The recording gap | MH370 Evidence Atlas</title>
+    <meta
+      name="description"
+      content="Compare the reported gap at Diego Garcia with the last satellite transmission."
+    />
+    <link rel="canonical" href="https://mh370-atlas.vercel.app/diego-garcia/" />
+    <meta property="og:title" content="The recording gap | MH370 Evidence Atlas" />
+    <meta
+      property="og:description"
+      content="Compare the reported gap at Diego Garcia with the last satellite transmission."
+    />
+    <meta property="og:image" content="https://mh370-atlas.vercel.app/share.jpg" />
+    <meta property="og:url" content="https://mh370-atlas.vercel.app/diego-garcia/" />
+    <meta name="theme-color" content="#060b12" />
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/field.css" />
+  </head>
+  <body class="study" data-study="diego-garcia">
+    <header>
+      <div class="headerInner wrap">
+        <a class="brand" href="/"
+          ><img src="/mark.svg" width="32" alt="" /><b>MH370</b><span>Evidence Atlas</span></a
+        >
+        <div class="back">
+          <a href="/#investigations">All studies</a><a href="/open/#requests">Contribute ↗</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="opening">
+        <div class="heading">
+          <div class="eyebrow"><span class="rule"></span>06 / Underwater sound</div>
+          <h1>The recording gap</h1>
+          <p>
+            Could a gap in the Diego Garcia hydrophone record have hidden an impact near Chagos? Line up
+            the reported interval with the satellite clock.
+          </p>
+        </div>
+        <figure class="panel" id="viewer">
+          <div class="charthead">8 March 2014<span>UTC</span></div>
+          <div class="interval">
+            <div class="stamp">Final signal <b>00:19:29</b></div>
+            <div class="gapbar"><i></i><b></b><span></span></div>
+            <div class="axis">
+              <span>00:00</span><span>01:00</span><span>02:00</span><span>03:00</span><span>04:00</span>
+            </div>
+          </div>
+          <div class="picks" id="gap">
+            <button aria-pressed="true">Timing note</button
+            ><button aria-pressed="false">Figure 5 caption</button
+            ><button aria-pressed="false">Paper text</button>
+          </div>
+          <div class="readout" id="clock"></div>
+          <label class="rangeLabel" for="distance"
+            >Illustrative sound path <output id="km"></output></label
+          ><input
+            aria-label="Sound path in kilometres"
+            id="distance"
+            type="range"
+            min="0"
+            max="1800"
+            step="10"
+            value="500"
+          />
+          <div id="arrival"></div>
+          <figcaption>
+            Amber marks the last exchange, teal the illustrative arrival, and the shaded block the
+            reported gap. The arrival assumes an immediate event and a constant 1,500 m/s sound speed.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="more">
+        <div>
+          <article id="timing">
+            <h2>Two different clocks</h2>
+            <p>
+              The 2019 paper is internally inconsistent. The text suggests the system restarted at 03:07
+              UTC after a 25-minute outage. The Figure 5 caption says the missing data began at 03:07.
+              Those readings imply different intervals. A February 2020 note from the map analyst
+              distinguishes corrupted data from 03:00 to 03:35:35 from a gap lasting until 04:00. Our
+              checks of the published maps put the main loss of detail around 03:36 to 04:00. The plot
+              checks are based on the same underlying sources. The timing remains provisional.
+            </p>
+          </article>
+          <article id="interpret">
+            <h2>Why does the difference matter?</h2>
+            <p>
+              Even the earliest interpretation begins more than two hours after the last exchange. A
+              direct acoustic signal from a nearby event at that time would travel to the station much
+              sooner under ordinary sound speeds. A delay alone cannot establish when or where the flight
+              ended.
+            </p>
+          </article>
+          <article id="request">
+            <h2>What would settle the timing?</h2>
+            <p>
+              The original H08S waveforms, station clock corrections and channel records would help
+              distinguish a recording outage from a feature of the published images. We did not obtain
+              those waveforms. The following recordings are from two separate Australian stations.
+            </p>
+            <div class="links"><a href="/#sound">Listen to Scott Reef and Perth Canyon</a></div>
+          </article>
+        </div>
+        <aside>
+          <div class="micro">Sources &amp; downloads</div>
+          <a
+            href="https://370location.org/2018/07/refining-hydrophone-triad-bearing-calibrations-with-seismic-survey-source-info/"
+            >H08S timing note</a
+          ><a
+            href="https://370location.org/2017/02/mh370-acoustic-triangulation-january-2017-progress-report/"
+            >Published acoustic maps</a
+          ><a href="https://doi.org/10.1038/s41598-018-37626-z">Scientific Reports · acoustic study</a
+          ><a href="https://github.com/grp06/mh370-atlas/tree/main/research/field"
+            >Methods and limitations</a
+          ><a href="https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0"
+            >Evidence downloads · v2.0.0</a
+          >
+        </aside>
+      </section>
+      <a class="next" href="/open/"><span>Next study</span><b>What evidence would help? ↗</b></a>
+    </main>
+    <script type="module" src="/src/field.js"></script>
+  </body>
+</html>

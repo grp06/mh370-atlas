@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Two passes over the same seabed | MH370 Evidence Atlas</title>
+    <meta
+      name="description"
+      content="Inspect 59 pairs of sonar images, then compare them with four known shipwrecks."
+    />
+    <link rel="canonical" href="https://mh370-atlas.vercel.app/sonar/" />
+    <meta property="og:title" content="Two passes over the same seabed | MH370 Evidence Atlas" />
+    <meta
+      property="og:description"
+      content="Inspect 59 pairs of sonar images, then compare them with four known shipwrecks."
+    />
+    <meta property="og:image" content="https://mh370-atlas.vercel.app/share.jpg" />
+    <meta property="og:url" content="https://mh370-atlas.vercel.app/sonar/" />
+    <meta name="theme-color" content="#060b12" />
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/field.css" />
+  </head>
+  <body class="study" data-study="sonar">
+    <header>
+      <div class="headerInner wrap">
+        <a class="brand" href="/"
+          ><img src="/mark.svg" width="32" alt="" /><b>MH370</b><span>Evidence Atlas</span></a
+        >
+        <div class="back">
+          <a href="/#investigations">All studies</a><a href="/open/#requests">Contribute ↗</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="opening">
+        <div class="heading">
+          <div class="eyebrow"><span class="rule"></span>02 / Southern Indian Ocean</div>
+          <h1>Two passes over the same seabed</h1>
+          <p>
+            Two instruments picked up bright returns just 14.7 m apart. The wider view shows a ridge, a
+            shadow and a boundary between survey strips.
+          </p>
+        </div>
+        <figure class="panel" id="viewer">
+          <div class="picks" id="mode">
+            <button aria-pressed="true">59 image pairs</button
+            ><button aria-pressed="false">Known wrecks</button>
+          </div>
+          <div class="pickrow">
+            <button id="prev" aria-label="Previous comparison">←</button
+            ><select id="pair" aria-label="Select comparison"></select
+            ><button id="next" aria-label="Next comparison">→</button>
+          </div>
+          <div class="strip">
+            <img id="plate" alt="Matched sonar views and regional seabed relief" />
+          </div>
+          <div class="readout" id="note"></div>
+          <a id="full" target="_blank" rel="noopener">Open original sheet ↗</a>
+          <figcaption>
+            Orange marks show the inspection point. Check the scale bars. The terrain panel covers a
+            wider area. Return strength varies with the instrument and direction of travel.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="more">
+        <div>
+          <article id="pair">
+            <h2>What does the pair show?</h2>
+            <p>
+              At 37.69104° S, 88.93017° E, the two brightest returns in the selected windows are close
+              together. One instrument was on an autonomous underwater vehicle (AUV), the other towed
+              behind a ship. A dark feature in the towed sonar image continues for over 100 m. A visible
+              strip boundary complicates the comparison. We found no identifiable aircraft structure
+              here. This site is in the southern Indian Ocean, far from Chagos.
+            </p>
+          </article>
+          <article id="sample">
+            <h2>Why these images?</h2>
+            <p>
+              We reviewed 59 pairs on relatively gentle terrain out of 3,427 pairs screened. The sheets
+              preserve the original image comparisons and review notes. We marked 19 rows as long ridges
+              and 13 as near an image edge. Four rows repeat features already counted. These are selected
+              examples, so a count of rows cannot establish the number of distinct objects.
+            </p>
+          </article>
+          <article id="controls">
+            <h2>Would the test find a known wreck?</h2>
+            <p>
+              The stricter screening rule missed documented wrecks. Compare the four controls and notice
+              how different the same site can look on a second pass. The 59 pairs and four controls are
+              recovered review sheets. The full detector run has not been rebuilt.
+            </p>
+          </article>
+          <article id="request">
+            <h2>What would help?</h2>
+            <p>
+              Raw sonar, vehicle navigation and a crossing from another direction would help separate a
+              real object from relief or processing effects. The original search team’s contact
+              annotations would also help check the interpretation.
+            </p>
+          </article>
+        </div>
+        <aside>
+          <div class="micro">Sources &amp; downloads</div>
+          <a href="https://www.ga.gov.au/about/projects/marine/mh370-data-release"
+            >Geoscience Australia data release</a
+          ><a
+            href="https://files.ausseabed.gov.au/survey/MH370-Phase2-SOnarImagery-Backscatter-5m-2018.zip"
+            >Phase 2 sonar mosaics · large ZIP</a
+          ><a
+            href="https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf#page=241"
+            >ATSB inspection records</a
+          ><a href="/field/sonar.json">All 59 review notes</a
+          ><a href="https://github.com/grp06/mh370-atlas/tree/main/research/field"
+            >Methods and limitations</a
+          ><a href="https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0"
+            >Evidence downloads · v2.0.0</a
+          >
+        </aside>
+      </section>
+      <a class="next" href="/voyages/"><span>Next study</span><b>Who recorded the trough? ↗</b></a>
+    </main>
+    <script type="module" src="/src/field.js"></script>
+  </body>
+</html>
