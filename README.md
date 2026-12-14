@@ -1,32 +1,39 @@
 # MH370 Evidence Atlas
 
-[Explore the atlas](https://mh370-atlas.vercel.app/) · [Download the new evidence](https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0) · [Read the research log](CHANGELOG.md) · [Contribute a source](https://mh370-atlas.vercel.app/open/)
+[Explore all seven investigations](https://mh370-atlas.vercel.app/#investigations) · [Download v2.0.0](https://github.com/grp06/mh370-atlas/releases/tag/v2.0.0) · [Reproduce the analyses](research/field/README.md) · [Contribute evidence](https://mh370-atlas.vercel.app/open/)
 
-[![The Indian Ocean and the final timing ring, with the distance from the Chagos Trough marked](public/share.jpg)](https://mh370-atlas.vercel.app/)
+Could a satellite have photographed MH370 off Sumatra? Did two sonar surveys pick up the same object? This independent atlas brings together seven investigations you can explore using public records. **We found no identifiable MH370 wreckage.**
 
-**We found no identifiable MH370 wreckage.** This independent investigation examines seven questions about the Indian Ocean search. The atlas lets you inspect real measurements, change assumptions and see where the records run out. The maps are unsuitable for navigation. No review point is a recommended recovery target.
+[![MH370 Evidence Atlas showing the Indian Ocean and the gap between Chagos and the final satellite timing ring](public/share.jpg)](https://mh370-atlas.vercel.app/)
 
-## Seven investigations
+## What we found
 
-| Study | What you can check |
+| Investigation | What the records show |
 | --- | --- |
-| [The Sumatra light](https://mh370-atlas.vercel.app/sumatra/) | Compare six detector windows recovered from the satellite archive. The flight scores on 182 other nights survive as summary counts. |
-| [Overlapping sonar](https://mh370-atlas.vercel.app/sonar/) | Review 59 paired images alongside four known wrecks. Image boundaries complicate the apparent match 14.7 m apart. |
-| [Ship recordings](https://mh370-atlas.vercel.app/voyages/) | Follow Isabu for 182.4 km through the box. A track does not establish whether an instrument was recording. |
-| [Chagos Trough](https://mh370-atlas.vercel.app/chagos/) | Explore 20 historical surveys and the gap in direct coverage. [One-page chart](public/pdf/chagos-trough.pdf) |
-| [The seventh arc](https://mh370-atlas.vercel.app/seventh-arc/) | Repeat the same ship comparison across 2014 at two assumed aircraft altitudes. |
-| [Diego Garcia](https://mh370-atlas.vercel.app/diego-garcia/) | Compare three readings of a reported recording gap against an illustrative sound travel time. |
-| [The Maldives hypothesis](https://mh370-atlas.vercel.app/#timing) | Explore the original timing, sonar, imagery, underwater sound and drift checks. |
+| [Lights off Sumatra](https://mh370-atlas.vercel.app/sumatra/) | Two lights appear [about 73 km apart](research/field/README.md). A single image can’t tell us how high they were or which way they were moving. |
+| [Overlapping sonar](https://mh370-atlas.vercel.app/sonar/) | Two bright returns were 14.7 m apart, near a ridge and a survey boundary. Our screening rule missed known wrecks. [Notes on 59 pairs](public/field/sonar.json). |
+| [Ship recordings](https://mh370-atlas.vercel.app/voyages/) | In April 2024, *Isabu* sailed [182.4 km](public/field/isabu.json) through the Chagos study area. We still don’t know whether its sonar was recording. |
+| [Chagos Trough](https://mh370-atlas.vercel.app/chagos/) | In water at least 5,000 m deep, 98.7% of the [map cells](research/field/floor-coverage.csv) rely on gravity estimates. The [20 archived surveys](research/field/surveys.csv) all predate the flight. |
+| [Ships near the seventh arc](https://mh370-atlas.vercel.app/seventh-arc/) | We estimated that two ships were within 10 km of the final satellite arc. At the same time of day, at least two ships came that close on [25 of 364 other dates](public/field/ships.json) assuming sea level, or 43 assuming an aircraft altitude of 10 km. |
+| [Diego Garcia](https://mh370-atlas.vercel.app/diego-garcia/) | A [paper](https://doi.org/10.1038/s41598-018-37626-z) gives conflicting accounts of whether an underwater recording gap began or ended at 03:07 UTC. The original recordings could resolve it. |
+| [Maldives and Chagos](https://mh370-atlas.vercel.app/#timing) | Assuming a flight altitude of 10 km, the nearest corner of the mapped Chagos Trough lies [3,391 km from the ring](research/output/timing-test.csv) allowed by the final transmission. The proposed Maldives site is even farther away. |
 
-The [new research guide](research/field/README.md) distinguishes analyses rebuilt from source, recovered review sheets and historical summaries. The [open questions](https://mh370-atlas.vercel.app/open/) identify the specific records that could help. Please keep correspondence private.
+## What you can reproduce
 
-## Original investigation · 12 December 2026
+The [field study guide](research/field/README.md#rebuild-the-measurements) walks through rebuilding six satellite image samples, *Isabu*’s route and a year of ship comparisons from public data. We ran both scripts and all eight output files matched the [published files](public/field/) byte for byte.
 
-[Illustrated report](public/pdf/mh370-search.pdf) · [Original notebook and evidence](https://github.com/grp06/mh370-atlas/releases/tag/v1.0.0)
+Only [summary counts](public/field/replay.csv) survive from the 182-night flight comparison. We couldn’t recover the full sonar scan or vessel register. See the [research log](CHANGELOG.md) for details.
 
-The nearest corner of the mapped Chagos Trough lies about 3,391 km from the final satellite timing ring in our reconstruction. One survey crossed a different proposed location in the Maldives. It recorded an unexplained rise we labeled U01. That pass missed the trough.
+[Download the field studies](https://github.com/grp06/mh370-atlas/releases/download/v2.0.0/field-studies.zip) · [Chagos map and data](https://github.com/grp06/mh370-atlas/releases/download/v2.0.0/chagos-evidence.zip) · [One-page chart](public/pdf/chagos-trough.pdf) · [Offline atlas](https://github.com/grp06/mh370-atlas/releases/download/v2.0.0/atlas-site.zip) · [Checksums](https://github.com/grp06/mh370-atlas/releases/download/v2.0.0/SHA256SUMS)
 
-## What we measured
+## Original Maldives investigation · 12 December 2026
+
+[Illustrated report](public/pdf/mh370-search.pdf) · [Interactive notebook](https://mh370-atlas.vercel.app/notebook/) · [Original evidence](https://github.com/grp06/mh370-atlas/releases/tag/v1.0.0)
+
+One survey crossed a proposed location in the Maldives. It recorded an unexplained rise we labeled U01. That pass missed the Chagos Trough.
+
+<details>
+<summary>Six original checks and the measurements behind them</summary>
 
 | Question | Result | Check the record |
 | --- | --- | --- |
@@ -37,12 +44,14 @@ The nearest corner of the mapped Chagos Trough lies about 3,391 km from the fina
 | Did two recorders hear an impact? | Scott Reef’s 5–20 Hz peak precedes Perth Canyon’s by 53.6 seconds. The equal-speed C1 calculation predicts the opposite order. The two peaks may represent different pulses. | [Delays](research/output/hydrophone-delay.csv) · [Alternate filters](research/output/imos-sensitivity.csv) |
 | Where might floating material go? | Two models missed the observed northern drifter by 101 and 647 km after 14 days. These simulations cannot locate a crash. | [Buoy observations](research/output/drifter-check.csv) · [Second model](research/output/alt-drifter-check.csv) · [Paired trials](research/output/offshore-paired.csv) |
 
-## Explore the measurements
+### Explore the measurements
 
 1. Start with the [four locations](https://mh370-atlas.vercel.app/notebook/#places). Compare the earlier X, the later arrow and bracket, and the gazetteer bounds. Toggle the sonar sources.
 2. In the [3D soundings](https://mh370-atlas.vercel.app/#sonar), drag to orbit, click a dot for its record, or use the arrow keys and Enter. Expand the view or set the vertical scale to 1×. Toggle **Show rejected** to see which measurements were excluded. Replay the pass to see the order of acquisition, then compare U02. The colored dots represent original accepted measurements after subtracting a fitted plane. The 32 m circle is a sampling region.
 3. In the [full notebook](https://mh370-atlas.vercel.app/notebook/), inspect the six sonar grids, satellite layers, raw pixel counts, ship reports, acoustic plots and coastal checks. The [100 annotated sources](research/output/references.csv) describe what each source supports.
 4. Review [how we searched](docs/prior-work.md), [the archive questions](docs/archive-questions.md), [the input manifest](research/public-inputs.csv) and [the complete data guide](research/README.md).
+
+</details>
 
 ## Run the site
 
@@ -56,7 +65,8 @@ npm run dev
 
 Open the local URL printed by Vite. In another terminal, `npm run test:browser` checks the seven studies, interactive controls and notebook on desktop and mobile. This uses an installed Chromium-compatible browser. Set `CHROME_PATH` if needed and `ATLAS_URL` to test another server. `npm run build` writes the static site to `dist/`. `npm run preview` serves it.
 
-## Reproduce the original checks
+<details>
+<summary>Reproduce the original Maldives checks from v1.0.0</summary>
 
 Download the [evidence ZIP](https://github.com/grp06/mh370-atlas/releases/download/v1.0.0/mh370-data.zip) and [release checksums](https://github.com/grp06/mh370-atlas/releases/download/v1.0.0/SHA256SUMS) to an empty directory. Run these commands there. The first data check uses only Python’s standard library.
 
@@ -78,19 +88,27 @@ python3 scripts/replicate_core.py
 
 The ZIP includes the critical processed GSF segment, 25 m GeoTIFFs, two unprocessed IMOS signal files with clock corrections, satellite samples, derived arrays, contact sheets and checksums. The other 62 source segments are linked and hashed in the ledger. Some original archives require provider access. The [methods guide](research/README.md) distinguishes self-contained checks from exploratory scripts that need additional inputs.
 
+</details>
+
 ## Repository guide
 
 | Path | Purpose |
 | --- | --- |
 | [src](src) | Three.js globe, per-sounding renderer, interactive maps, pixel and waveform viewers, and searchable references |
 | [public](public) | Browser-ready data, sonar sheets, imagery, audio, reports and online notebook |
+| [research/field](research/field) | Methods, scripts, survey records and input checksums for the six follow-up studies |
+| [public/field](public/field) | Satellite samples, track data, sonar images and review notes |
 | [research/output](research/output) | 111 indexed tables and layers, plus the Addu source record |
 | [research/scripts](research/scripts) | Analysis, catalog searches, cross-checks and original notebook templates |
 | [tools](tools) | Browser data preparation, rendering and notebook builds. See the [build notes](docs/data-formats.md). |
 | [tests](tests) | Numerical, structural, browser and offline notebook checks |
 
-## Reuse and corrections
+## How to help
 
-Original code is [MIT licensed](LICENSE). Original writing and figure design are available under CC BY 4.0. Third-party material has separate terms, including a noncommercial restriction on the fishing-effort summaries. Read [credits and reuse](CREDITS.md) before extracting layers.
+We’re looking for [recording logs from *Sagar Kanya* and *Isabu*](https://mh370-atlas.vercel.app/open/#requests) and an independent sonar crossing of U01. [Share a source or correction](https://github.com/grp06/mh370-atlas/issues/new?template=evidence.yml) with a public link, date, coordinates and units where available. GitHub issues are public. Please keep personal correspondence and restricted data private.
 
-Corrections are welcome in [GitHub issues](https://github.com/grp06/mh370-atlas/issues). Please include the source, coordinates, date, units and exact record, image or calculation. An independent sonar crossing of U01 would be particularly useful.
+## Citation and reuse
+
+[Cite the atlas](CITATION.cff) and the original datasets you use. Original code is [MIT licensed](LICENSE). Original writing and figure design are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material has [separate terms](CREDITS.md), including noncommercial restrictions on the Australian ship tracks and fishing-effort summaries.
+
+The maps are unsuitable for navigation. No review point is a recommended recovery target.
